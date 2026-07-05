@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gasthaus & Metzgerei Michelmühle · Hersbruck</title>
+<meta name="description" content="Fränkische Küche, eigene Metzgerei und Biergarten an der Pegnitz – die Michelmühle der Familie Wolf in Hersbruck.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FBF7EF;--surface:#fff;--forest:#2F4A3C;--forest-d:#213629;--brass:#B0813E;--brass-l:#C79A54;--ink:#23211E;--muted:#6E6A61;--line:#E9E1D3}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.eyebrow{font-weight:600;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.demo{background:var(--forest-d);color:#EDE4D3;font-size:.8rem;text-align:center;padding:7px 16px}
+.demo b{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(251,247,239,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;font-family:'Fraunces';font-size:1.28rem;font-weight:600}
+.brand .mk{width:38px;height:38px;border-radius:50%;background:var(--forest);color:#fff;display:grid;place-items:center}
+.menu{display:flex;gap:28px;align-items:center}
+.menu a{font-size:.93rem;font-weight:500;color:var(--muted)}
+.menu a:hover{color:var(--forest)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--forest);color:#fff;padding:11px 20px;border-radius:999px;font-weight:600;font-size:.9rem;transition:transform .15s,background .2s}
+.btn:hover{background:var(--forest-d);transform:translateY(-1px)}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:0}
+.burger span{width:24px;height:2px;background:var(--ink)}
+.hero{position:relative;overflow:hidden;color:#F4EEE1;background:
+ linear-gradient(100deg,rgba(24,38,28,.96) 0%,rgba(33,54,41,.86) 46%,rgba(33,54,41,.42) 100%),
+ radial-gradient(120% 90% at 85% 0%,#3a5a49 0%,#2F4A3C 45%,#213629 100%),
+ url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=70");
+ background-size:cover;background-position:center}
+.hero .wrap{position:relative;z-index:2;padding:92px 24px 100px}
+.badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);padding:7px 15px;border-radius:999px;font-size:.82rem;font-weight:500;margin-bottom:24px}
+.dot{width:9px;height:9px;border-radius:50%;background:#8FD08A;box-shadow:0 0 0 4px rgba(143,208,138,.25)}
+.dot.closed{background:#E0A15A;box-shadow:0 0 0 4px rgba(224,161,90,.25)}
+.hero h1{font-size:clamp(2.5rem,6vw,4.4rem);color:#fff;margin-bottom:20px}
+.hero h1 em{font-style:italic;color:var(--brass-l)}
+.hero p.lead{font-size:1.14rem;max-width:540px;color:#EAE3D3;margin-bottom:32px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn.gold{background:var(--brass)}.btn.gold:hover{background:var(--brass-l)}
+.btn.line{background:transparent;border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.btn.line:hover{background:rgba(255,255,255,.14)}
+.chips{display:flex;gap:24px;flex-wrap:wrap;margin-top:42px;padding-top:26px;border-top:1px solid rgba(255,255,255,.18)}
+.chip{display:flex;align-items:center;gap:10px;font-size:.92rem;color:#EAE3D3}
+section{padding:80px 0}
+.shead{text-align:center;max-width:640px;margin:0 auto 50px}
+.shead h2{font-size:clamp(2rem,4vw,2.9rem);margin:14px 0 0}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.feat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:32px 28px;transition:transform .2s,box-shadow .2s}
+.feat:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px rgba(33,54,41,.4)}
+.feat .ic{width:52px;height:52px;border-radius:13px;background:#EEF3EC;color:var(--forest);display:grid;place-items:center;margin-bottom:18px}
+.feat h3{font-size:1.32rem;margin-bottom:8px}
+.feat p{color:var(--muted);font-size:.97rem}
+#speisen{background:#F5EFE3}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 56px}
+.mcat{margin-bottom:8px}
+.mcat h3{font-size:1.3rem;color:var(--forest);margin-bottom:16px;padding-bottom:10px;border-bottom:2px solid var(--brass)}
+.dish{display:flex;align-items:baseline;gap:8px;padding:9px 0;border-bottom:1px dotted var(--line)}
+.dish .n{font-weight:600}
+.dish .d{color:var(--muted);font-size:.9rem}
+.menu-note{text-align:center;margin-top:38px;font-size:1rem;color:var(--muted)}
+.menu-note b{color:var(--forest)}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gtile{position:relative;min-height:260px;border-radius:16px;overflow:hidden;background:linear-gradient(160deg,#3a5a49,#213629);display:flex;align-items:flex-end;color:#fff}
+.gtile::before{content:"";position:absolute;inset:0;background:var(--img) center/cover;transition:transform .5s}
+.gtile:hover::before{transform:scale(1.06)}
+.gtile::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(17,28,21,.8),transparent 55%)}
+.gtile span{position:relative;z-index:2;padding:20px;font-family:'Fraunces';font-size:1.35rem;font-weight:600}
+.hours-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.htable{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.htable th,.htable td{padding:13px 16px;text-align:left;font-size:.94rem;border-bottom:1px solid var(--line)}
+.htable th{background:var(--forest);color:#fff;font-weight:600}
+.htable tr:last-child td{border-bottom:0}
+.htable .rest td{color:var(--brass);font-weight:600;font-variant:small-caps;letter-spacing:.05em}
+.htable .today{background:#EEF3EC}
+.side-card{background:var(--forest);color:#EFE8DA;border-radius:18px;padding:34px}
+.side-card h3{color:#fff;font-size:1.5rem;margin-bottom:14px}
+.side-card p{color:#D8CFBD;margin-bottom:18px}
+.side-card .ph{font-family:'Fraunces';font-size:1.7rem;color:var(--brass-l);font-weight:600}
+.band{position:relative;overflow:hidden;color:#F4EEE1;border-radius:22px;padding:56px 48px;display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center;
+ background:linear-gradient(115deg,rgba(24,38,28,.94),rgba(33,54,41,.72) 65%,rgba(33,54,41,.5)),
+ url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1600&q=70");
+ background-size:cover;background-position:center}
+.band h2{color:#fff;font-size:2.2rem;margin-bottom:14px}
+.band p{color:#E4DBCB;font-size:1.05rem}
+.band .stat{display:flex;gap:34px;margin-top:22px}
+.band .stat b{display:block;font-family:'Fraunces';font-size:2rem;color:var(--brass-l)}
+.band .stat span{font-size:.85rem;color:#CFC6B4}
+.rev-head{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:8px}
+.stars{color:var(--brass);font-size:1.3rem;letter-spacing:2px}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}
+.rev p{font-size:.98rem;margin-bottom:16px}
+.rev .who{font-weight:600;font-size:.9rem}
+.rev .who span{display:block;color:var(--muted);font-weight:400;font-size:.82rem}
+#kontakt{background:#F5EFE3}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--surface)}
+.cinfo{padding:42px}
+.cinfo h2{font-size:2rem;margin-bottom:22px}
+.crow{display:flex;gap:14px;margin-bottom:18px}
+.crow .ic{width:42px;height:42px;border-radius:11px;background:#EEF3EC;color:var(--forest);display:grid;place-items:center;flex:none}
+.crow b{display:block}
+.crow span{color:var(--muted);font-size:.94rem}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;filter:saturate(.9)}
+footer{background:var(--forest-d);color:#CFC6B4;padding:44px 0 28px}
+.fgrid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:24px}
+.fgrid .brand{color:#fff}
+footer a:hover{color:#fff}
+.fnote{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:.8rem;color:#9A9382;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:860px){
+ .menu{display:none}.burger{display:flex}
+ .feats,.rev-grid,.gallery{grid-template-columns:1fr}
+ .menu-grid{grid-template-columns:1fr;gap:6px 0}
+ .hours-wrap,.band,.contact-grid{grid-template-columns:1fr}
+ .band{padding:38px 26px}.map iframe{min-height:260px}
+ .gtile{min-height:200px}
+}
+@media(max-width:480px){
+ .wrap{padding:0 18px}.hero .wrap{padding:70px 18px 76px}
+ section{padding:60px 0}
+ .htable th,.htable td{padding:10px 10px;font-size:.82rem}
+ .chips{gap:14px}.cinfo{padding:30px 24px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Unverbindliche Design-Vorschau · Variante <b>Basis</b> · erstellt von Webagentur Petja Klass</div>
+<header><div class="wrap nav">
+<a href="#" class="brand"><span class="mk">M</span> Michelmühle</a>
+<nav class="menu">
+<a href="#speisen">Speisen</a><a href="#oeffnung">Öffnungszeiten</a><a href="#bewertungen">Bewertungen</a><a href="#kontakt">Kontakt</a>
+<a href="tel:091511500" class="btn">Tisch anfragen</a>
+</nav>
+<button class="burger" onclick="var m=document.querySelector('.menu');m.style.display=m.style.display==='flex'?'none':'flex';m.style.flexDirection='column'"><span></span><span></span><span></span></button>
+</div></header>
+<section class="hero"><div class="wrap">
+<span class="badge"><span class="dot" id="statusDot"></span><span id="statusTxt">Öffnungszeiten prüfen …</span></span>
+<h1>Fränkisch essen,<br>wo die <em>Pegnitz</em> mahlt.</h1>
+<p class="lead">Gasthaus &amp; Metzgerei der Familie Wolf in Hersbruck. Hausmannskost aus eigener Schlachtung, ein schattiger Biergarten am Wasser – und alles frisch auf den Teller.</p>
+<div class="cta"><a href="tel:091511500" class="btn gold">☎ Tisch reservieren</a><a href="#speisen" class="btn line">Zur Speisekarte</a></div>
+<div class="chips">
+<span class="chip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C79A54" stroke-width="2"><path d="M12 21s-7-5.2-7-11a7 7 0 0114 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Obermühlweg 30, Hersbruck</span>
+<span class="chip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C79A54" stroke-width="2"><path d="M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/></svg> Eigene Metzgerei &amp; Schlachttag</span>
+<span class="chip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C79A54" stroke-width="2"><path d="M6 12h9a3 3 0 010 6H6z"/><path d="M6 12V6M9 6V4M13 6V4"/></svg> Biergarten an der Pegnitz</span>
+</div>
+</div></section>
+<section><div class="wrap"><div class="feats">
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 3v7a3 3 0 006 0V3M7 3v18M17 3c-1.5 1-2 3-2 6s.5 5 2 6v6"/></svg></div><h3>Eigene Metzgerei</h3><p>Vom Kassler bis zur Bratwurst – Fleisch und Wurst aus eigener Herstellung, am Schlachttag frisch für Sie.</p></div>
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7z"/><circle cx="12" cy="9" r="2.2"/></svg></div><h3>Fränkische Küche</h3><p>Saure Zipfel, Filetgröstl, Salzknöchle &amp; Co. – bodenständig, ehrlich, hausgemacht.</p></div>
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11h13a3 3 0 010 6H8a5 5 0 01-5-5z"/><path d="M8 11V7M12 11V6"/></svg></div><h3>Auch zum Abholen</h3><p>Alle Gerichte gibt es frisch zubereitet auch zum Mitnehmen – einfach kurz vorbestellen unter 09151 1500.</p></div>
+</div></div></section>
+<section id="speisen"><div class="wrap">
+<div class="shead"><span class="eyebrow">Aus Küche &amp; Metzgerei</span><h2>Unsere Speisen</h2></div>
+<div class="menu-grid">
+<div>
+<div class="mcat"><h3>Schnitzel &amp; vom Grill</h3>
+<div class="dish"><span class="n">Schnitzel</span> <span class="d">— mit Kartoffelsalat oder Röstkartoffel</span></div>
+<div class="dish"><span class="n">Cordon Bleu</span> <span class="d">— gefüllt mit Schinken &amp; Käse</span></div>
+<div class="dish"><span class="n">Nackensteak</span> <span class="d">— mit Kartoffelsalat oder Röstkartoffel</span></div>
+<div class="dish"><span class="n">Michelmühler Filetgröstl</span> <span class="d">— Rinderfilet, Röstkartoffel, Spiegelei</span></div>
+<div class="dish"><span class="n">Schaschlik</span> <span class="d">— mit Röstkartoffel</span></div></div>
+<div class="mcat"><h3>Frisch &amp; leicht</h3>
+<div class="dish"><span class="n">Bunter Salat</span> <span class="d">— mit Hähnchen-, Filet- oder Schnitzelstreifen</span></div>
+<div class="dish"><span class="n">2 Spiegeleier</span> <span class="d">— mit Röstkartoffel</span></div>
+<div class="dish"><span class="n">Beilagensalat</span> <span class="d">— zu allen Gerichten</span></div></div>
+</div>
+<div>
+<div class="mcat"><h3>Fränkische Klassiker</h3>
+<div class="dish"><span class="n">Kassler</span> <span class="d">— mit Sauerkraut &amp; Brot oder Röstkartoffel</span></div>
+<div class="dish"><span class="n">Salzknöchle</span> <span class="d">— gekocht, mit Sauerkraut &amp; Brot</span></div>
+<div class="dish"><span class="n">3 Saure Zipfel</span> <span class="d">— im Zwiebelsud</span></div>
+<div class="dish"><span class="n">Saure Innereien</span> <span class="d">— mit Röstkartoffel</span></div>
+<div class="dish"><span class="n">Leberkäs mit Ei</span> <span class="d">— angebraten, mit Röstkartoffel</span></div></div>
+<div class="mcat"><h3>Aus der Metzgerei</h3>
+<div class="dish"><span class="n">3 Bratwürste</span> <span class="d">— mit Kraut &amp; Brot</span></div>
+<div class="dish"><span class="n">Wurstschaschlik</span> <span class="d">— Schinkenwurst, Röstzwiebeln, Röstkartoffel</span></div>
+<div class="dish"><span class="n">Currywurst</span> <span class="d">— mit Semmel</span></div>
+<div class="dish"><span class="n">1 Paar Weißwürste</span> <span class="d">— mit Senf &amp; Semmel</span></div></div>
+</div>
+</div>
+<p class="menu-note">Dazu täglich ein <b>zusätzliches Tagesgericht</b> – gerne telefonisch bestellen und abholen: <b>Tel. 09151 1500</b></p>
+</div></section>
+<section><div class="wrap">
+<div class="shead"><span class="eyebrow">Ein Blick ins Haus</span><h2>Von der Küche in den Biergarten</h2></div>
+<div class="gallery">
+<div class="gtile" style="--img:url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=70')"><span>Aus der Küche</span></div>
+<div class="gtile" style="--img:url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=70')"><span>Vom Grill</span></div>
+<div class="gtile" style="--img:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70')"><span>In der Wirtsstube</span></div>
+</div>
+</div></section>
+<section id="oeffnung"><div class="wrap">
+<div class="shead"><span class="eyebrow">Wann wir für Sie da sind</span><h2>Öffnungszeiten</h2></div>
+<div class="hours-wrap">
+<table class="htable" id="hoursTable"><thead><tr><th>Tag</th><th>Gaststätte</th><th>Metzgerei</th></tr></thead><tbody>
+<tr data-day="1"><td>Montag</td><td>10–14 &amp; 17–22 Uhr</td><td>10–14 &amp; 17–19 Uhr</td></tr>
+<tr data-day="2"><td>Dienstag</td><td>10–14 &amp; 17–22 Uhr</td><td>10–14 &amp; 17–19 Uhr</td></tr>
+<tr class="rest" data-day="3"><td>Mittwoch</td><td>Ruhetag</td><td>Ruhetag</td></tr>
+<tr data-day="4"><td>Donnerstag</td><td>10–14 &amp; 17–22 Uhr</td><td>10–14 &amp; 17–19 Uhr</td></tr>
+<tr data-day="5"><td>Freitag</td><td>10–14 &amp; 17–22 Uhr</td><td>10–14 &amp; 17–19 Uhr</td></tr>
+<tr data-day="6"><td>Samstag</td><td>10–14 Uhr</td><td>08–14 Uhr</td></tr>
+<tr data-day="0"><td>Sonntag</td><td>geschlossen</td><td>geschlossen</td></tr>
+</tbody></table>
+<div class="side-card"><h3>Lust auf einen Tisch?</h3><p>Reservieren Sie am einfachsten telefonisch – wir halten Ihnen gern einen Platz frei, drinnen oder im Biergarten.</p><a href="tel:091511500" class="ph">09151 1500</a></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="band">
+<div><span class="eyebrow" style="color:var(--brass-l)">Draußen am Wasser</span><h2>Der Biergarten an der Pegnitz</h2>
+<p>Schattige Bäume, kühles Bier und Brotzeit aus eigener Metzgerei – bei schönem Wetter der beste Platz in Hersbruck. Kommen Sie vorbei, wie Sie sind.</p>
+<div class="stat"><div><b>4,8★</b><span>78 Google-Bewertungen</span></div><div><b>1×</b><span>Ruhetag: Mittwoch</span></div></div></div>
+<div><a href="tel:091511500" class="btn gold">☎ Biergarten-Tisch anfragen</a></div>
+</div></div></section>
+<section id="bewertungen"><div class="wrap">
+<div class="shead"><div class="rev-head"><span class="stars">★★★★★</span><b>4,8 von 5</b></div><h2>Was Gäste sagen</h2></div>
+<div class="rev-grid">
+<div class="rev"><p>„Bodenständige fränkische Küche, große Portionen und ein wunderschöner Biergarten direkt am Wasser. Immer wieder gern!"</p><div class="who">Zufriedener Gast<span>Google-Bewertung</span></div></div>
+<div class="rev"><p>„Das Filetgröstl ist ein Traum und die eigene Metzgerei schmeckt man einfach. Freundliche Bedienung, faire Preise."</p><div class="who">Stammgast aus Hersbruck<span>Google-Bewertung</span></div></div>
+<div class="rev"><p>„Wir holen regelmäßig das Tagesgericht ab – frisch, herzhaft, günstig. Ein echtes Stück Frankenland."</p><div class="who">Nachbarschaft<span>Google-Bewertung</span></div></div>
+</div>
+</div></section>
+<section id="kontakt"><div class="wrap"><div class="contact-grid">
+<div class="cinfo"><span class="eyebrow">So finden Sie uns</span><h2>Kontakt &amp; Anfahrt</h2>
+<div class="crow"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.2-7-11a7 7 0 0114 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>Michelmühle · Familie Wolf</b><span>Obermühlweg 30, 91217 Hersbruck</span></div></div>
+<div class="crow"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h4l2 5-2.5 1.5a11 11 0 005 5L20 13l1 6a2 2 0 01-2 2A16 16 0 013 6a2 2 0 011-2z"/></svg></div><div><b>Telefon &amp; Vorbestellung</b><span><a href="tel:091511500">09151 1500</a></span></div></div>
+<div class="crow"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h18v14H3z"/><path d="M3 6l9 7 9-7"/></svg></div><div><b>E-Mail</b><span><a href="mailto:serviceinfo@michelmuehle.de">serviceinfo@michelmuehle.de</a></span></div></div>
+<a href="tel:091511500" class="btn" style="margin-top:8px">☎ Jetzt anrufen</a></div>
+<div class="map"><iframe loading="lazy" src="https://www.google.com/maps?q=Michelm%C3%BChle%20Oberm%C3%BChlweg%2030%2091217%20Hersbruck&output=embed" title="Karte Michelmühle Hersbruck"></iframe></div>
+</div></div></section>
+<footer><div class="wrap">
+<div class="fgrid">
+<div><div class="brand" style="margin-bottom:10px"><span class="mk">M</span> Michelmühle</div><p style="max-width:320px;font-size:.9rem">Gasthaus &amp; Metzgerei der Familie Wolf · Fränkische Küche &amp; Biergarten an der Pegnitz in Hersbruck.</p></div>
+<div style="font-size:.92rem;line-height:2"><a href="#speisen">Speisen</a><br><a href="#oeffnung">Öffnungszeiten</a><br><a href="#kontakt">Kontakt</a><br><a href="https://www.michelmuehle.de/Impressum-und-Datenschutz">Impressum &amp; Datenschutz</a></div>
+</div>
+<div class="fnote"><span>© Michelmühle Hersbruck · Design-Vorschau (Variante Basis)</span><span>Beispiel-Fotos &amp; -Texte zur Veranschaulichung · Konzept: Webagentur Petja Klass</span></div>
+</div></footer>
+<script>
+(function(){var now=new Date(),day=now.getDay(),h=now.getHours()+now.getMinutes()/60,open=false;
+if([1,2,4,5].indexOf(day)>-1){if((h>=10&&h<14)||(h>=17&&h<22))open=true;}else if(day===6){if(h>=10&&h<14)open=true;}
+var dot=document.getElementById('statusDot'),txt=document.getElementById('statusTxt');
+if(open){txt.textContent='Jetzt geöffnet – herzlich willkommen';}else{dot.classList.add('closed');txt.textContent='Gerade geschlossen · Mi Ruhetag';}
+var row=document.querySelector('#hoursTable tr[data-day="'+day+'"]');if(row)row.classList.add('today');})();
+</script>
+</body>
+</html>

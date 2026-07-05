@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michelmühle — Wirtshaus & Metzgerei an der Pegnitz | Hersbruck</title>
+<meta name="description" content="Fränkische Wirtshausküche aus eigener Metzgerei, ein Biergarten an der Pegnitz und Gastgeber aus Leidenschaft: die Michelmühle der Familie Wolf in Hersbruck.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#12140E;--bg2:#181B12;--paper:#F1EADA;--gold:#C9A24B;--gold-l:#E6CB7E;--cream:#ECE6D6;--muted:#9E9B8A;--line:rgba(236,230,214,.14)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Fraunces',Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.015em}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.eyebrow{font-family:'Inter';font-weight:500;font-size:.74rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.demo{position:relative;z-index:40;background:#0C0E09;color:#C9C4B2;font-size:.76rem;text-align:center;padding:8px 16px;letter-spacing:.06em;border-bottom:1px solid var(--line)}
+.demo b{color:var(--gold-l)}
+.prog{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--gold-l));width:0;z-index:60;transition:width .1s}
+header{position:sticky;top:0;z-index:45;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(12,14,9,.86);backdrop-filter:blur(14px);border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;transition:padding .4s}
+.brand{font-family:'Fraunces';font-size:1.4rem;font-weight:500;letter-spacing:.02em;display:flex;align-items:center;gap:12px}
+.brand .rule{width:26px;height:1px;background:var(--gold)}
+.nav-links{display:flex;gap:34px;align-items:center}
+.nav-links a{font-size:.86rem;letter-spacing:.04em;color:var(--cream);opacity:.82;position:relative;transition:opacity .2s}
+.nav-links a:hover{opacity:1}
+.nav-links a.rsv::after{display:none}
+.nav-links a:not(.rsv)::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--gold);transition:width .3s}
+.nav-links a:not(.rsv):hover::after{width:100%}
+.rsv{border:1px solid var(--gold);color:var(--gold-l)!important;padding:9px 20px;border-radius:1px;opacity:1!important;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;transition:background .3s,color .3s}
+.rsv:hover{background:var(--gold);color:#12140E!important}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer}
+.burger span{width:26px;height:1.5px;background:var(--cream)}
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;z-index:2;
+ background:linear-gradient(105deg,rgba(15,17,11,.95) 0%,rgba(18,20,14,.8) 46%,rgba(18,20,14,.5) 100%),
+ url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1700&q=72");
+ background-size:cover;background-position:center}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 12% 100%,rgba(201,162,75,.22),transparent 70%)}
+.hero-inner{position:relative;z-index:3;padding:110px 0 90px}
+.hero .eyebrow{opacity:0;transform:translateY(20px);animation:rise .9s .2s forwards}
+.hero h1{font-size:clamp(3.2rem,11vw,9rem);font-weight:300;margin:22px 0 8px;line-height:.92}
+.hero h1 .l{display:block;opacity:0;transform:translateY(40px);animation:rise 1s forwards}
+.hero h1 .l:nth-child(1){animation-delay:.32s}
+.hero h1 .l:nth-child(2){animation-delay:.46s;font-style:italic;color:var(--gold-l);margin-left:.5em}
+.hero .sub{max-width:520px;font-size:1.1rem;font-weight:300;color:#E4DFCF;margin:28px 0 38px;opacity:0;transform:translateY(20px);animation:rise .9s .7s forwards}
+.hero .actions{display:flex;gap:18px;flex-wrap:wrap;align-items:center;opacity:0;transform:translateY(20px);animation:rise .9s .85s forwards}
+.cta-gold{background:var(--gold);color:#14160F;padding:15px 30px;border-radius:1px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:.76rem;transition:transform .25s,box-shadow .25s}
+.cta-gold:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(201,162,75,.6)}
+.cta-line{color:var(--cream);font-size:.82rem;letter-spacing:.06em;display:inline-flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding-bottom:4px;transition:border-color .3s}
+.cta-line:hover{border-color:var(--gold)}
+.hero-meta{position:relative;z-index:3;margin-top:44px}
+.hmeta{display:flex;gap:40px;flex-wrap:wrap;opacity:0;transform:translateY(20px);animation:rise .9s 1s forwards}
+.hmeta div span{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.hmeta div b{font-family:'Fraunces';font-weight:500;font-size:1.02rem;color:var(--cream)}
+@keyframes rise{to{opacity:1;transform:none}}
+.marquee{position:relative;z-index:2;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;background:var(--bg2);overflow:hidden;white-space:nowrap}
+.mq-track{display:inline-flex;animation:scroll 34s linear infinite}
+.mq-track span{font-family:'Fraunces';font-style:italic;font-size:1.5rem;color:var(--cream);opacity:.55;padding:0 30px}
+.mq-track span::after{content:"·";color:var(--gold);margin-left:60px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+[data-reveal]{opacity:0;transform:translateY(34px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+section{position:relative;z-index:2;padding:118px 0}
+.section-num{font-family:'Fraunces';font-style:italic;color:var(--gold);opacity:.7;font-size:1rem;margin-bottom:18px;display:block}
+.story{background:var(--bg)}
+.story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.story h2{font-size:clamp(2.1rem,4.5vw,3.6rem);font-weight:300;margin-bottom:26px}
+.story h2 em{font-style:italic;color:var(--gold-l)}
+.story p{color:#CFC9B8;font-weight:300;font-size:1.05rem;margin-bottom:20px}
+.story p .dc{float:left;font-family:'Fraunces';font-size:3.6rem;line-height:.8;color:var(--gold);padding:6px 14px 0 0;font-weight:400}
+.story-visual{position:relative;aspect-ratio:4/5;border-radius:2px;overflow:hidden;border:1px solid var(--line);
+ background:linear-gradient(160deg,rgba(28,33,21,.45),rgba(15,17,11,.65)),
+ url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1100&q=72");
+ background-size:cover;background-position:center;display:flex;align-items:flex-end}
+.story-visual .cap{position:relative;z-index:2;padding:26px;font-family:'Fraunces';font-style:italic;font-size:1.15rem;color:var(--cream);text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.sig{background:var(--bg2)}
+.sig-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:46px;flex-wrap:wrap}
+.sig-head h2{font-size:clamp(2.1rem,4.5vw,3.6rem);font-weight:300}
+.sig-list{border-top:1px solid var(--line)}
+.sig-item{display:grid;grid-template-columns:56px 1fr auto;gap:24px;align-items:center;padding:28px 10px;border-bottom:1px solid var(--line);transition:background .4s,padding .4s}
+.sig-item:hover{background:linear-gradient(90deg,rgba(201,162,75,.08),transparent);padding-left:24px}
+.sig-item .no{font-family:'Fraunces';font-style:italic;color:var(--gold);font-size:1.1rem}
+.sig-item h3{font-size:1.6rem;font-weight:400}
+.sig-item .dsc{color:var(--muted);font-size:.95rem;font-weight:300;max-width:520px;margin-top:4px}
+.sig-item .tag{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-l);border:1px solid var(--line);padding:6px 12px;border-radius:1px;white-space:nowrap}
+.menu-sec{background:var(--paper);color:#2a2419}
+.menu-sec .eyebrow,.menu-sec .section-num{color:#9a7d2f}
+.menu-sec h2{font-size:clamp(2.1rem,4.5vw,3.6rem);font-weight:300;color:#231d13;margin-bottom:8px}
+.menu-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px 70px;margin-top:48px}
+.mgroup{margin-bottom:24px}
+.mgroup h3{font-size:1.1rem;letter-spacing:.16em;text-transform:uppercase;font-family:'Inter';font-weight:600;color:#9a7d2f;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid rgba(42,36,25,.18)}
+.mrow{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:8px 0}
+.mrow .nm{font-family:'Fraunces';font-size:1.15rem;color:#231d13}
+.mrow .in{color:#6a6152;font-size:.88rem;font-weight:300;text-align:right;max-width:230px}
+.menu-foot{margin-top:42px;text-align:center;color:#6a6152;font-style:italic;font-family:'Fraunces'}
+.menu-foot b{color:#231d13;font-style:normal}
+.butcher{text-align:center;
+ background:linear-gradient(rgba(15,17,11,.9),rgba(18,20,14,.9)),
+ url("https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1600&q=70");
+ background-size:cover;background-position:center;background-attachment:fixed}
+.butcher .inner{max-width:760px;margin:0 auto}
+.butcher h2{font-size:clamp(2rem,4.4vw,3.3rem);font-weight:300;margin:18px 0 24px}
+.butcher h2 em{font-style:italic;color:var(--gold-l)}
+.butcher p{color:#D6D1C0;font-weight:300;font-size:1.06rem}
+.bmarks{display:flex;justify-content:center;gap:56px;margin-top:42px;flex-wrap:wrap}
+.bmarks div b{display:block;font-family:'Fraunces';font-size:2.4rem;color:var(--gold-l);font-weight:400}
+.bmarks div span{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.beer{border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+ background:linear-gradient(120deg,rgba(15,17,11,.94),rgba(24,27,18,.72) 60%,rgba(24,27,18,.55)),
+ url("https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1600&q=70");
+ background-size:cover;background-position:center}
+.beer-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.beer h2{font-size:clamp(2.1rem,4.6vw,3.8rem);font-weight:300;margin-bottom:24px}
+.beer h2 em{font-style:italic;color:var(--gold-l)}
+.beer p{color:#D6D1C0;font-weight:300;font-size:1.05rem;margin-bottom:18px}
+.beer-card{border:1px solid var(--line);border-radius:2px;padding:36px;background:rgba(10,12,7,.55);backdrop-filter:blur(4px)}
+.beer-card .stars{color:var(--gold);letter-spacing:3px;font-size:1.2rem}
+.beer-card .rate{font-family:'Fraunces';font-size:2.6rem;color:var(--cream)}
+.beer-card .cnt{color:var(--muted);font-size:.9rem;margin-bottom:22px}
+.beer-card .quote{font-family:'Fraunces';font-style:italic;font-size:1.14rem;color:#E4DECC;min-height:84px;transition:opacity .5s}
+.beer-card .qwho{font-size:.8rem;color:var(--gold-l);letter-spacing:.1em;margin-top:12px}
+.reserve{background:var(--bg2)}
+.res-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.reserve h2{font-size:clamp(2.1rem,4.6vw,3.6rem);font-weight:300;margin-bottom:20px}
+.reserve p{color:#CFC9B8;font-weight:300;margin-bottom:24px}
+.res-phone{font-family:'Fraunces';font-size:2.2rem;color:var(--gold-l)}
+.res-hours{margin-top:28px;border-top:1px solid var(--line);padding-top:22px;font-size:.9rem;color:var(--muted);line-height:2}
+.res-hours b{color:var(--cream);font-weight:500}
+form{display:grid;gap:16px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+input,select{width:100%;background:rgba(0,0,0,.28);border:1px solid var(--line);color:var(--cream);padding:14px 16px;border-radius:1px;font-family:'Inter';font-size:.95rem}
+input:focus,select:focus{outline:none;border-color:var(--gold)}
+label{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;display:block}
+button.submit{background:var(--gold);color:#14160F;border:0;padding:15px;border-radius:1px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem;cursor:pointer;transition:background .3s}
+button.submit:hover{background:var(--gold-l)}
+.demo-hint{font-size:.74rem;color:var(--muted);font-style:italic}
+.toast{margin-top:6px;font-size:.9rem;color:var(--gold-l);opacity:0;transition:opacity .4s}
+.toast.show{opacity:1}
+footer{background:#0C0E09;padding:66px 0 32px;position:relative;z-index:2;border-top:1px solid var(--line)}
+.f-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:42px}
+.f-top .brand{margin-bottom:16px}
+.f-top p{color:var(--muted);font-weight:300;font-size:.93rem;max-width:300px}
+.f-col h4{font-family:'Inter';font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.f-col a,.f-col span{display:block;color:#BDB8A7;font-size:.92rem;margin-bottom:10px;font-weight:300}
+.f-col a:hover{color:var(--gold-l)}
+.f-bottom{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.75rem;color:var(--muted)}
+.pill{position:fixed;right:24px;bottom:24px;z-index:50;background:var(--gold);color:#14160F;padding:14px 24px;border-radius:999px;font-weight:600;font-size:.8rem;letter-spacing:.06em;box-shadow:0 14px 34px -12px rgba(0,0,0,.6);opacity:0;transform:translateY(20px);transition:opacity .4s,transform .4s}
+.pill.show{opacity:1;transform:none}
+.pill:hover{background:var(--gold-l)}
+@media(max-width:900px){
+ .nav-links{display:none}.nav-links.open{display:flex;position:absolute;top:100%;right:0;left:0;flex-direction:column;background:rgba(12,14,9,.97);padding:20px 32px;gap:20px;border-bottom:1px solid var(--line)}
+ .burger{display:flex}
+ .story-grid,.beer-grid,.res-grid,.menu-cols,.f-top{grid-template-columns:1fr;gap:40px}
+ .story-visual{aspect-ratio:16/11}
+ .sig-item{grid-template-columns:36px 1fr;gap:14px}.sig-item .tag{display:none}
+ section{padding:82px 0}
+ .butcher{background-attachment:scroll}
+}
+@media(max-width:560px){
+ .wrap{padding:0 20px}.hero-inner{padding:80px 0 70px}
+ .f2{grid-template-columns:1fr}
+ .hmeta{gap:24px}.bmarks{gap:30px}
+ .marquee .mq-track span{font-size:1.2rem}
+}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div class="prog" id="prog"></div>
+<div class="demo">Unverbindliche Design-Vorschau · Variante <b>Premium</b> · gestaltet von Webagentur Petja Klass</div>
+<header id="hdr"><div class="wrap nav">
+<a href="#" class="brand"><span class="rule"></span>Michelmühle</a>
+<nav class="nav-links" id="navlinks">
+<a href="#story">Haus</a><a href="#speisekarte">Küche</a><a href="#metzgerei">Metzgerei</a><a href="#biergarten">Biergarten</a>
+<a href="#reservieren" class="rsv">Reservieren</a>
+</nav>
+<button class="burger" onclick="document.getElementById('navlinks').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+<section class="hero"><div class="wrap hero-inner">
+<span class="eyebrow">Hersbruck · an der Pegnitz · seit jeher gastlich</span>
+<h1><span class="l">Die</span><span class="l">Michelmühle</span></h1>
+<p class="sub">Fränkische Wirtshausküche aus eigener Metzgerei — serviert dort, wo einst das Wasser die Mühle trieb. Familie Wolf bittet zu Tisch.</p>
+<div class="actions">
+<a href="#reservieren" class="cta-gold">Tisch reservieren</a>
+<a href="#speisekarte" class="cta-line">Speisekarte entdecken →</a>
+</div>
+<div class="hero-meta"><div class="hmeta">
+<div><span>Adresse</span><b>Obermühlweg 30, Hersbruck</b></div>
+<div><span>Bewertung</span><b>4,8 ★ · 78 Gäste</b></div>
+<div><span>Ruhetag</span><b>Mittwoch</b></div>
+</div></div>
+</div></section>
+<div class="marquee"><div class="mq-track">
+<span>Filetgröstl</span><span>Saure Zipfel</span><span>Kassler &amp; Kraut</span><span>Cordon Bleu</span><span>Salzknöchle</span><span>Wurstschaschlik</span><span>Leberkäs mit Ei</span><span>Bratwürste</span><span>Filetgröstl</span><span>Saure Zipfel</span><span>Kassler &amp; Kraut</span><span>Cordon Bleu</span><span>Salzknöchle</span><span>Wurstschaschlik</span><span>Leberkäs mit Ei</span><span>Bratwürste</span>
+</div></div>
+<section class="story" id="story"><div class="wrap"><div class="story-grid">
+<div data-reveal>
+<span class="section-num">01 — Das Haus</span>
+<h2>Wo die Pegnitz die <em>Mühle</em> trieb.</h2>
+<p><span class="dc">S</span>eit Generationen führt Familie Wolf die Michelmühle als das, was ein fränkisches Wirtshaus sein soll: ehrlich, herzlich und ohne Schnickschnack. Was auf den Tisch kommt, stammt aus der eigenen Metzgerei nebenan — vom Schlachttag bis zum Teller nur ein paar Schritte.</p>
+<p>Drinnen die warme Wirtsstube, draußen der Biergarten unter alten Bäumen am Wasser. Man kommt für das Essen — und bleibt für den Abend.</p>
+</div>
+<div class="story-visual" data-reveal><div class="cap">Am Wasser gelegen, seit jeher.</div></div>
+</div></div></section>
+<section class="sig" id="signatures"><div class="wrap">
+<div class="sig-head" data-reveal>
+<div><span class="section-num">02 — Aus der Küche</span><h2>Unsere Handschrift</h2></div>
+<p style="color:var(--muted);max-width:340px;font-weight:300">Ein paar Gerichte, für die man immer wieder kommt — hausgemacht, herzhaft, fränkisch.</p>
+</div>
+<div class="sig-list">
+<div class="sig-item" data-reveal><span class="no">01</span><div><h3>Michelmühler Filetgröstl</h3><div class="dsc">Zarte Rinderfiletscheibchen auf knuspriger Röstkartoffel, gekrönt von einem Spiegelei. Unser Klassiker des Hauses.</div></div><span class="tag">Signature</span></div>
+<div class="sig-item" data-reveal><span class="no">02</span><div><h3>Saure Zipfel im Zwiebelsud</h3><div class="dsc">Drei Bratwürste, sanft im würzigen Essigsud gegart — fränkischer geht es kaum.</div></div><span class="tag">Franken pur</span></div>
+<div class="sig-item" data-reveal><span class="no">03</span><div><h3>Kassler mit Sauerkraut</h3><div class="dsc">Mager oder durchwachsen, aus eigener Herstellung, mit Kraut und frischem Brot.</div></div><span class="tag">Metzgerei</span></div>
+<div class="sig-item" data-reveal><span class="no">04</span><div><h3>Cordon Bleu</h3><div class="dsc">Schweineschnitzel, gefüllt mit Schinken und Käse — mit Kartoffelsalat oder Röstkartoffel.</div></div><span class="tag">Beliebt</span></div>
+</div>
+</div></section>
+<section class="menu-sec" id="speisekarte"><div class="wrap">
+<div style="text-align:center;max-width:620px;margin:0 auto" data-reveal>
+<span class="section-num">03 — Die Karte</span>
+<h2>Speisekarte</h2>
+<p style="color:#6a6152;font-weight:300">Alle Gerichte auch frisch zum Abholen — bitte kurz vorbestellen.</p>
+</div>
+<div class="menu-cols">
+<div data-reveal>
+<div class="mgroup"><h3>Schnitzel &amp; vom Grill</h3>
+<div class="mrow"><span class="nm">Schnitzel</span><span class="in">Kartoffelsalat oder Röstkartoffel</span></div>
+<div class="mrow"><span class="nm">Cordon Bleu</span><span class="in">gefüllt mit Schinken &amp; Käse</span></div>
+<div class="mrow"><span class="nm">Nackensteak</span><span class="in">Kartoffelsalat oder Röstkartoffel</span></div>
+<div class="mrow"><span class="nm">Filetgröstl</span><span class="in">Rinderfilet · Röstkartoffel · Ei</span></div>
+<div class="mrow"><span class="nm">Schaschlik</span><span class="in">mit Röstkartoffel</span></div>
+</div>
+<div class="mgroup"><h3>Frisch &amp; leicht</h3>
+<div class="mrow"><span class="nm">Bunter Salat</span><span class="in">Hähnchen, Filet oder Schnitzelstreifen</span></div>
+<div class="mrow"><span class="nm">2 Spiegeleier</span><span class="in">mit Röstkartoffel</span></div>
+<div class="mrow"><span class="nm">Beilagensalat</span><span class="in">zu allen Gerichten</span></div>
+</div>
+</div>
+<div data-reveal>
+<div class="mgroup"><h3>Fränkische Klassiker</h3>
+<div class="mrow"><span class="nm">Kassler</span><span class="in">Sauerkraut &amp; Brot oder Röstkartoffel</span></div>
+<div class="mrow"><span class="nm">Salzknöchle</span><span class="in">gekocht · Sauerkraut &amp; Brot</span></div>
+<div class="mrow"><span class="nm">Saure Zipfel</span><span class="in">im Zwiebelsud</span></div>
+<div class="mrow"><span class="nm">Saure Innereien</span><span class="in">mit Röstkartoffel</span></div>
+<div class="mrow"><span class="nm">Leberkäs mit Ei</span><span class="in">angebraten · Röstkartoffel</span></div>
+</div>
+<div class="mgroup"><h3>Aus der Metzgerei</h3>
+<div class="mrow"><span class="nm">3 Bratwürste</span><span class="in">mit Kraut &amp; Brot</span></div>
+<div class="mrow"><span class="nm">Wurstschaschlik</span><span class="in">Röstzwiebeln · Röstkartoffel</span></div>
+<div class="mrow"><span class="nm">Currywurst</span><span class="in">mit Semmel</span></div>
+<div class="mrow"><span class="nm">Weißwürste</span><span class="in">Paar · Senf &amp; Semmel</span></div>
+</div>
+</div>
+</div>
+<p class="menu-foot" data-reveal>Täglich ein zusätzliches <b>Tagesgericht</b> · Bestellung &amp; Abholung unter <b>09151 1500</b></p>
+</div></section>
+<section class="butcher" id="metzgerei"><div class="wrap"><div class="inner" data-reveal>
+<span class="section-num">04 — Die Metzgerei</span>
+<h2>Vom eigenen <em>Schlachttag</em>.</h2>
+<p>Das, was die Michelmühle besonders macht: eine eigene Metzgerei unter demselben Dach. Wurst und Fleisch entstehen im Haus — was mittags auf dem Teller liegt, können Sie nebenan frisch mit nach Hause nehmen.</p>
+<div class="bmarks">
+<div><b>100%</b><span>aus eigener Herstellung</span></div>
+<div><b>Sa</b><span>Metzgerei ab 08 Uhr</span></div>
+<div><b>Frisch</b><span>Bestellung &amp; Abholung</span></div>
+</div>
+</div></div></section>
+<section class="beer" id="biergarten"><div class="wrap"><div class="beer-grid">
+<div data-reveal>
+<span class="section-num">05 — Draußen</span>
+<h2>Der Biergarten <em>am Wasser</em>.</h2>
+<p>Alte Bäume, ein kühles Bier und Brotzeit aus eigener Metzgerei — an schönen Tagen der schönste Platz in Hersbruck, direkt an der Pegnitz.</p>
+<p>Ohne Reservierung, ohne Steifheit. Kommen Sie vorbei, wie Sie sind.</p>
+<a href="#reservieren" class="cta-line" style="margin-top:10px">Platz anfragen →</a>
+</div>
+<div class="beer-card" data-reveal>
+<div class="stars">★★★★★</div>
+<div class="rate" id="rateNum">4,8</div>
+<div class="cnt">aus 78 Google-Bewertungen</div>
+<div class="quote" id="qText">„Große Portionen, faire Preise und ein Biergarten zum Verlieben."</div>
+<div class="qwho" id="qWho">— Google-Gast</div>
+</div>
+</div></div></section>
+<section class="reserve" id="reservieren"><div class="wrap"><div class="res-grid">
+<div data-reveal>
+<span class="section-num">06 — Zu Gast</span>
+<h2>Tisch reservieren</h2>
+<p>Am schnellsten geht es telefonisch — wir halten Ihnen gern einen Platz frei, in der Stube oder im Biergarten.</p>
+<a href="tel:091511500" class="res-phone">09151 1500</a>
+<div class="res-hours">
+<b>Gaststätte</b> · Mo, Di, Do, Fr 10–14 &amp; 17–22 · Sa 10–14<br>
+<b>Metzgerei</b> · Mo, Di, Do, Fr 10–14 &amp; 17–19 · Sa 08–14<br>
+<b>Ruhetag</b> · Mittwoch &amp; Sonntag
+</div>
+</div>
+<form data-reveal onsubmit="return resSubmit(event)">
+<div><label>Name</label><input type="text" required placeholder="Ihr Name"></div>
+<div class="f2">
+<div><label>Datum</label><input type="date" required></div>
+<div><label>Uhrzeit</label><input type="time" required></div>
+</div>
+<div class="f2">
+<div><label>Personen</label><select><option>1–2</option><option>3–4</option><option>5–6</option><option>7+</option></select></div>
+<div><label>Bereich</label><select><option>Wirtsstube</option><option>Biergarten</option><option>egal</option></select></div>
+</div>
+<button class="submit" type="submit">Anfrage senden</button>
+<div class="demo-hint">Design-Vorschau — im Live-Betrieb geht die Anfrage direkt an die Michelmühle.</div>
+<div class="toast" id="toast">Danke! Ihre Anfrage wäre jetzt unterwegs. ✓</div>
+</form>
+</div></div></section>
+<footer><div class="wrap">
+<div class="f-top">
+<div><div class="brand" style="justify-content:flex-start"><span class="rule"></span>Michelmühle</div>
+<p>Gasthaus &amp; Metzgerei der Familie Wolf. Fränkische Wirtshausküche und Biergarten an der Pegnitz in Hersbruck.</p></div>
+<div class="f-col"><h4>Haus</h4><a href="#story">Über uns</a><a href="#speisekarte">Speisekarte</a><a href="#metzgerei">Metzgerei</a><a href="#biergarten">Biergarten</a></div>
+<div class="f-col"><h4>Kontakt</h4><span>Obermühlweg 30<br>91217 Hersbruck</span><a href="tel:091511500">09151 1500</a><a href="mailto:serviceinfo@michelmuehle.de">serviceinfo@michelmuehle.de</a></div>
+</div>
+<div class="f-bottom">
+<span>© Michelmühle Hersbruck · Design-Vorschau (Variante Premium)</span>
+<span>Beispiel-Fotos &amp; -Texte · Konzept &amp; Gestaltung: Webagentur Petja Klass</span>
+</div>
+</div></footer>
+<a href="#reservieren" class="pill" id="pill">Tisch reservieren</a>
+<script>
+var hdr=document.getElementById('hdr'),prog=document.getElementById('prog'),pill=document.getElementById('pill');
+function onScroll(){var y=scrollY,h=document.body.scrollHeight-innerHeight;
+ hdr.classList.toggle('scrolled',y>40);
+ prog.style.width=(h>0?(y/h*100):0)+'%';
+ pill.classList.toggle('show',y>innerHeight*0.9);}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.14});
+document.querySelectorAll('[data-reveal]').forEach(function(el){io.observe(el);});
+var rn=document.getElementById('rateNum'),done=false;
+var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!done){done=true;var v=0;var t=setInterval(function(){v+=0.13;if(v>=4.8){v=4.8;clearInterval(t);}rn.textContent=v.toFixed(1).replace('.',',');},26);}})},{threshold:.6});
+io2.observe(rn);
+var quotes=[["„Große Portionen, faire Preise und ein Biergarten zum Verlieben.","— Google-Gast"],
+["„Das Filetgröstl ist der Wahnsinn — und die eigene Metzgerei schmeckt man.","— Stammgast, Hersbruck"],
+["„Herzliche Bedienung, ehrliche fränkische Küche. Immer wieder gern.","— Google-Bewertung"]];
+var qi=0,qT=document.getElementById('qText'),qW=document.getElementById('qWho');
+setInterval(function(){qi=(qi+1)%quotes.length;qT.style.opacity=0;qW.style.opacity=0;
+ setTimeout(function(){qT.textContent=quotes[qi][0];qW.textContent=quotes[qi][1];qT.style.opacity=1;qW.style.opacity=1;},420);},4200);
+function resSubmit(e){e.preventDefault();document.getElementById('toast').classList.add('show');e.target.querySelector('button').textContent='Gesendet ✓';return false;}
+</script>
+</body>
+</html>
