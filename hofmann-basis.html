@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rechtsanwalt Hans-Walter Hofmann · Pegnitz · Ihre Kanzlei vor Ort</title>
+<meta name="description" content="Rechtsanwaltskanzlei Hans-Walter Hofmann in Pegnitz – kompetente Beratung und Vertretung im Zivil-, Verkehrs-, Straf- und Steuerrecht. Persönlich, verlässlich, lösungsorientiert.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F6F8;--surface:#fff;--navy:#1E2A44;--navy-d:#141D30;--gold:#A9884E;--gold-l:#C2A063;--ink:#1E2733;--muted:#5C6675;--line:#E2E5EB}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.eyebrow{font-weight:600;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.demo{background:var(--navy-d);color:#D6DBE6;font-size:.8rem;text-align:center;padding:7px 16px}.demo b{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(245,246,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Fraunces';font-size:1.18rem;font-weight:600}
+.brand .mk{width:38px;height:38px;border-radius:7px;background:var(--navy);color:var(--gold-l);display:grid;place-items:center;font-family:'Fraunces'}
+.menu{display:flex;gap:24px;align-items:center}.menu a{font-size:.93rem;font-weight:500;color:var(--muted)}.menu a:hover{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;padding:11px 20px;border-radius:6px;font-weight:600;font-size:.9rem;transition:transform .15s,background .2s}
+.btn:hover{background:var(--navy-d);transform:translateY(-1px)}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:0}.burger span{width:24px;height:2px;background:var(--ink)}
+.hero{position:relative;overflow:hidden;color:#EEF1F6;background:
+ linear-gradient(105deg,rgba(15,21,36,.95) 0%,rgba(30,42,68,.82) 50%,rgba(30,42,68,.5) 100%),
+ url("https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1600&q=70");background-size:cover;background-position:center}
+.hero .wrap{position:relative;z-index:2;padding:92px 24px 100px}
+.badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);padding:7px 15px;border-radius:6px;font-size:.82rem;font-weight:500;margin-bottom:22px}
+.hero h1{font-size:clamp(2.4rem,5.5vw,4.2rem);color:#fff;margin-bottom:18px}.hero h1 em{font-style:italic;color:var(--gold-l)}
+.hero p.lead{font-size:1.12rem;max-width:560px;color:#DDE2EC;margin-bottom:30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn.gold{background:var(--gold)}.btn.gold:hover{background:var(--gold-l)}
+.btn.line{background:transparent;border:1.5px solid rgba(255,255,255,.45);color:#fff}.btn.line:hover{background:rgba(255,255,255,.14)}
+.chips{display:flex;gap:24px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.18)}
+.chip{display:flex;align-items:center;gap:9px;font-size:.92rem;color:#DDE2EC}
+section{padding:80px 0}
+.shead{text-align:center;max-width:640px;margin:0 auto 46px}.shead h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:12px 0 0}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:30px 26px;transition:transform .2s,box-shadow .2s}
+.feat:hover{transform:translateY(-4px);box-shadow:0 18px 40px -26px rgba(20,29,48,.4)}
+.feat .ic{width:50px;height:50px;border-radius:10px;background:#ECEEF3;color:var(--navy);display:grid;place-items:center;margin-bottom:16px}
+.feat h3{font-size:1.22rem;margin-bottom:8px}.feat p{color:var(--muted);font-size:.95rem}
+#rechtsgebiete{background:#fff}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rcard{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:24px 24px;border-left:3px solid var(--gold)}
+.rcard h3{font-size:1.12rem;color:var(--navy);margin-bottom:6px}.rcard p{color:var(--muted);font-size:.92rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.about-visual{aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:linear-gradient(160deg,rgba(30,42,68,.15),rgba(20,29,48,.4)),url("https://images.unsplash.com/photo-1589391886645-d51941baf7fb?auto=format&fit=crop&w=1000&q=72");background-size:cover;background-position:center}
+.about h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin-bottom:16px}
+.about p{color:var(--muted);margin-bottom:16px}
+.about .sig{font-family:'Fraunces';font-style:italic;font-size:1.2rem;color:var(--navy);margin-top:6px}
+#kontakt{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--surface)}
+.cinfo{padding:42px}.cinfo h2{font-size:1.9rem;margin-bottom:20px}
+.crow{display:flex;gap:14px;margin-bottom:18px}
+.crow .ic{width:42px;height:42px;border-radius:9px;background:#ECEEF3;color:var(--navy);display:grid;place-items:center;flex:none}
+.crow b{display:block}.crow span{color:var(--muted);font-size:.93rem}
+.map iframe{width:100%;height:100%;min-height:340px;border:0}
+footer{background:var(--navy-d);color:#B7BFCE;padding:44px 0 28px}
+.fgrid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:22px}.fgrid .brand{color:#fff}
+footer a:hover{color:#fff}
+.fnote{border-top:1px solid rgba(255,255,255,.12);padding-top:16px;font-size:.8rem;color:#8791a4;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:860px){.menu{display:none}.burger{display:flex}.feats,.rgrid{grid-template-columns:1fr}.about,.contact-grid{grid-template-columns:1fr}.map iframe{min-height:260px}}
+@media(max-width:480px){.wrap{padding:0 18px}.hero .wrap{padding:70px 18px 76px}section{padding:58px 0}.cinfo{padding:30px 24px}.chips{gap:14px}}
+</style>
+</head>
+<body>
+<div class="demo">Unverbindliche Design-Vorschau · Variante <b>Basis</b> · erstellt von Webagentur Petja Klass</div>
+<header><div class="wrap nav">
+<a href="#" class="brand"><span class="mk">H</span> Kanzlei Hofmann</a>
+<nav class="menu"><a href="#rechtsgebiete">Rechtsgebiete</a><a href="#kanzlei">Kanzlei</a><a href="#kontakt">Kontakt</a><a href="tel:09241483040" class="btn">Anrufen</a></nav>
+<button class="burger" onclick="var m=document.querySelector('.menu');m.style.display=m.style.display==='flex'?'none':'flex';m.style.flexDirection='column'"><span></span><span></span><span></span></button>
+</div></header>
+<section class="hero"><div class="wrap">
+<span class="badge">Rechtsanwaltskanzlei in Pegnitz</span>
+<h1>Rechtlicher Rat, auf den Sie sich <em>verlassen</em> können.</h1>
+<p class="lead">Sie haben ein rechtliches Problem? Ich bin gerne für Sie da – persönlich, verständlich und stets darauf bedacht, möglichst eine außergerichtliche Lösung zu finden. Schließlich geht es um Ihr Geld und Ihre Zeit.</p>
+<div class="cta"><a href="tel:09241483040" class="btn gold">☎ (09241) 48 30 40</a><a href="#rechtsgebiete" class="btn line">Rechtsgebiete</a></div>
+<div class="chips"><span class="chip">Kanzlei in Pegnitz</span><span class="chip">Außergerichtlich &amp; vor Gericht</span><span class="chip">Persönliche Beratung</span></div>
+</div></section>
+<section><div class="wrap"><div class="feats">
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v18M6 8h12M5 8l-2 6a3 3 0 006 0L7 8M19 8l-2 6a3 3 0 006 0l-2-6"/></svg></div><h3>Lösungsorientiert</h3><p>Wo immer möglich, suche ich die außergerichtliche Einigung – sie spart Ihnen Geld, Zeit und Nerven.</p></div>
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 21V9l8-5 8 5v12M4 21h16M9 21v-6h6v6"/></svg></div><h3>Vor allen Instanzen</h3><p>Notfalls vertrete ich Sie vor allen Amts-, Land- und Oberlandesgerichten sowie den Fachgerichtsbarkeiten.</p></div>
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg></div><h3>Persönlich für Sie da</h3><p>Kein anonymer Apparat: Sie sprechen direkt mit Ihrem Anwalt und werden verständlich beraten.</p></div>
+</div></div></section>
+<section id="rechtsgebiete"><div class="wrap">
+<div class="shead"><span class="eyebrow">Womit ich Ihnen helfe</span><h2>Meine Rechtsgebiete</h2></div>
+<div class="rgrid">
+<div class="rcard"><h3>Zivil- &amp; Vertragsrecht</h3><p>Rechtsstreitigkeiten aller Art – von der Forderung bis zum Vertrag.</p></div>
+<div class="rcard"><h3>Verkehrsrecht</h3><p>Nach einem Unfall im Straßenverkehr Ansprüche geltend machen.</p></div>
+<div class="rcard"><h3>Straf- &amp; Ordnungswidrigkeiten</h3><p>Beistand in Straf- und Ordnungswidrigkeitenverfahren.</p></div>
+<div class="rcard"><h3>Steuer- &amp; Finanzrecht</h3><p>Ärger mit Finanzbehörden – ich stehe Ihnen zur Seite.</p></div>
+<div class="rcard"><h3>Arbeits-, Sozial- &amp; Verwaltungsrecht</h3><p>Vertretung vor den entsprechenden Fachgerichten.</p></div>
+<div class="rcard"><h3>Allgemeine Rechtsberatung</h3><p>Sie haben eine Frage zum Thema Recht? Fragen Sie mich.</p></div>
+</div>
+</div></section>
+<section id="kanzlei"><div class="wrap"><div class="about">
+<div class="about-visual"></div>
+<div>
+<span class="eyebrow">Ihr Ansprechpartner</span>
+<h2>Rechtsanwalt Hans-Walter Hofmann</h2>
+<p>Ob Rechtsstreit, Ansprüche nach einem Verkehrsunfall, Beistand im Strafverfahren oder Fragen zum Steuerrecht – ich nehme mir Zeit, höre zu und finde den für Sie besten Weg.</p>
+<p>Mein Anspruch: möglichst eine außergerichtliche Lösung. Und wenn ein Prozess nötig wird, vertrete ich Sie konsequent vor allen zuständigen Gerichten.</p>
+<div class="sig">Ihr Hans-Walter Hofmann, Rechtsanwalt</div>
+</div>
+</div></div></section>
+<section id="kontakt"><div class="wrap"><div class="contact-grid">
+<div class="cinfo"><span class="eyebrow">So erreichen Sie mich</span><h2>Kontakt &amp; Anfahrt</h2>
+<div class="crow"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.2-7-11a7 7 0 0114 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>Rechtsanwaltskanzlei Hans-Walter Hofmann</b><span>Pegnitz</span></div></div>
+<div class="crow"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h4l2 5-2.5 1.5a11 11 0 005 5L14 12l5 2 1 6a2 2 0 01-2 2A16 16 0 013 6a2 2 0 011-2z"/></svg></div><div><b>Telefon</b><span><a href="tel:09241483040">(09241) 48 30 40</a></span></div></div>
+<div class="crow"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h18v14H3z"/><path d="M3 6l9 7 9-7"/></svg></div><div><b>E-Mail</b><span><a href="mailto:info@ra-hofmann-pegnitz.de">info@ra-hofmann-pegnitz.de</a></span></div></div>
+<a href="tel:09241483040" class="btn" style="margin-top:8px">☎ Jetzt anrufen</a></div>
+<div class="map"><iframe loading="lazy" src="https://www.google.com/maps?q=Rechtsanwalt%20Hofmann%20Pegnitz&output=embed" title="Karte Kanzlei Hofmann Pegnitz"></iframe></div>
+</div></div></section>
+<footer><div class="wrap">
+<div class="fgrid">
+<div><div class="brand" style="margin-bottom:10px"><span class="mk">H</span> Kanzlei Hofmann</div><p style="max-width:320px;font-size:.9rem">Rechtsanwaltskanzlei Hans-Walter Hofmann · Pegnitz · Beratung und Vertretung in vielen Rechtsgebieten.</p></div>
+<div style="font-size:.92rem;line-height:2"><a href="#rechtsgebiete">Rechtsgebiete</a><br><a href="#kanzlei">Kanzlei</a><br><a href="#kontakt">Kontakt</a><br><a href="https://www.ra-hofmann-pegnitz.de/impressum/index.php">Impressum</a></div>
+</div>
+<div class="fnote"><span>© Rechtsanwaltskanzlei Hans-Walter Hofmann · Design-Vorschau (Variante Basis)</span><span>Beispiel-Fotos zur Veranschaulichung · Konzept: Webagentur Petja Klass</span></div>
+</div></footer>
+</body></html>

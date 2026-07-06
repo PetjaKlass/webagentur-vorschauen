@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schreinerei Herbert — Einrichtungsbau & Restaurierung seit 1945 | Nürnberg</title>
+<meta name="description" content="Meisterhaftes Handwerk seit 1945: Schreinerei Herbert in Nürnberg für Innenausbau, Möbel nach Maß, Restaurierung und Denkmalpflege. Referenzen u. a. Altes Rathaus, PUMA, IHK.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1B140D;--bg2:#241A11;--paper:#F1E9DA;--gold:#C4923F;--gold-l:#E2BC74;--cream:#EEE6D5;--muted:#A39985;--line:rgba(238,230,213,.14)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Fraunces',Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.015em}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.eyebrow{font-weight:500;font-size:.74rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-l)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.demo{position:relative;z-index:40;background:#140E08;color:#C9BFA9;font-size:.76rem;text-align:center;padding:8px 16px;letter-spacing:.06em;border-bottom:1px solid var(--line)}.demo b{color:var(--gold-l)}
+.prog{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--gold-l));width:0;z-index:60;transition:width .1s}
+header{position:sticky;top:0;z-index:45;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(20,14,8,.86);backdrop-filter:blur(14px);border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.brand{font-family:'Fraunces';font-size:1.34rem;font-weight:500;letter-spacing:.02em;display:flex;align-items:center;gap:12px}.brand .rule{width:24px;height:1px;background:var(--gold)}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{font-size:.86rem;letter-spacing:.04em;color:var(--cream);opacity:.82}.nav-links a:hover{opacity:1}
+.rsv{border:1px solid var(--gold);color:var(--gold-l)!important;padding:9px 20px;border-radius:1px;opacity:1!important;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;transition:background .3s,color .3s}.rsv:hover{background:var(--gold);color:#1B140D!important}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer}.burger span{width:26px;height:1.5px;background:var(--cream)}
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;z-index:2;
+ background:linear-gradient(105deg,rgba(20,14,8,.95) 0%,rgba(27,20,13,.8) 46%,rgba(27,20,13,.5) 100%),
+ url("https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=1700&q=72");background-size:cover;background-position:center}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 12% 100%,rgba(196,146,63,.22),transparent 70%)}
+.hero-inner{position:relative;z-index:3;padding:110px 0 90px}
+.hero .eyebrow{opacity:0;transform:translateY(20px);animation:rise .9s .2s forwards}
+.hero h1{font-size:clamp(3rem,10vw,8rem);font-weight:300;margin:22px 0 8px;line-height:.94}
+.hero h1 .l{display:block;opacity:0;transform:translateY(40px);animation:rise 1s forwards}
+.hero h1 .l:nth-child(1){animation-delay:.32s}.hero h1 .l:nth-child(2){animation-delay:.46s;font-style:italic;color:var(--gold-l);margin-left:.4em}
+.hero .sub{max-width:540px;font-size:1.1rem;font-weight:300;color:#E5DCC9;margin:28px 0 38px;opacity:0;transform:translateY(20px);animation:rise .9s .7s forwards}
+.hero .actions{display:flex;gap:18px;flex-wrap:wrap;align-items:center;opacity:0;transform:translateY(20px);animation:rise .9s .85s forwards}
+.cta-gold{background:var(--gold);color:#1B140D;padding:15px 30px;border-radius:1px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:.76rem;transition:transform .25s,box-shadow .25s}.cta-gold:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(196,146,63,.6)}
+.cta-line{color:var(--cream);font-size:.82rem;letter-spacing:.06em;display:inline-flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding-bottom:4px;transition:border-color .3s}.cta-line:hover{border-color:var(--gold)}
+.hero-meta{position:relative;z-index:3;margin-top:44px}
+.hmeta{display:flex;gap:40px;flex-wrap:wrap;opacity:0;transform:translateY(20px);animation:rise .9s 1s forwards}
+.hmeta div span{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}.hmeta div b{font-family:'Fraunces';font-weight:500;font-size:1.02rem;color:var(--cream)}
+@keyframes rise{to{opacity:1;transform:none}}
+.marquee{position:relative;z-index:2;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;background:var(--bg2);overflow:hidden;white-space:nowrap}
+.mq-track{display:inline-flex;animation:scroll 32s linear infinite}
+.mq-track span{font-family:'Fraunces';font-style:italic;font-size:1.5rem;color:var(--cream);opacity:.55;padding:0 30px}.mq-track span::after{content:"·";color:var(--gold);margin-left:60px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+[data-reveal]{opacity:0;transform:translateY(34px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}[data-reveal].in{opacity:1;transform:none}
+section{position:relative;z-index:2;padding:116px 0}
+.section-num{font-family:'Fraunces';font-style:italic;color:var(--gold-l);opacity:.8;font-size:1rem;margin-bottom:18px;display:block}
+.story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.story h2{font-size:clamp(2.1rem,4.5vw,3.5rem);font-weight:300;margin-bottom:26px}.story h2 em{font-style:italic;color:var(--gold-l)}
+.story p{color:#D3CAB6;font-weight:300;font-size:1.05rem;margin-bottom:20px}.story p .dc{float:left;font-family:'Fraunces';font-size:3.6rem;line-height:.8;color:var(--gold);padding:6px 14px 0 0}
+.story-visual{position:relative;aspect-ratio:4/5;border-radius:2px;overflow:hidden;border:1px solid var(--line);
+ background:linear-gradient(160deg,rgba(40,28,16,.35),rgba(20,14,8,.6)),url("https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1100&q=72");background-size:cover;background-position:center;display:flex;align-items:flex-end}
+.story-visual .cap{position:relative;z-index:2;padding:26px;font-family:'Fraunces';font-style:italic;font-size:1.15rem;color:var(--cream);text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.sig{background:var(--bg2)}
+.sig-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:46px;flex-wrap:wrap}.sig-head h2{font-size:clamp(2.1rem,4.5vw,3.5rem);font-weight:300}
+.sig-list{border-top:1px solid var(--line)}
+.sig-item{display:grid;grid-template-columns:56px 1fr auto;gap:24px;align-items:center;padding:28px 10px;border-bottom:1px solid var(--line);transition:background .4s,padding .4s}
+.sig-item:hover{background:linear-gradient(90deg,rgba(196,146,63,.08),transparent);padding-left:24px}
+.sig-item .no{font-family:'Fraunces';font-style:italic;color:var(--gold-l);font-size:1.1rem}.sig-item h3{font-size:1.55rem;font-weight:400}
+.sig-item .dsc{color:var(--muted);font-size:.95rem;font-weight:300;max-width:540px;margin-top:4px}
+.sig-item .tag{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-l);border:1px solid var(--line);padding:6px 12px;border-radius:1px;white-space:nowrap}
+.ref-sec{background:var(--paper);color:#2a2115}
+.ref-sec .eyebrow,.ref-sec .section-num{color:#9a7431}
+.ref-sec h2{font-size:clamp(2.1rem,4.5vw,3.5rem);font-weight:300;color:#241c11;margin-bottom:8px}
+.ref-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:46px}
+.ref-card{border:1px solid rgba(42,33,21,.16);border-radius:3px;padding:26px 28px;background:rgba(255,255,255,.4)}
+.ref-card .k{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#9a7431;margin-bottom:8px}
+.ref-card h3{font-family:'Fraunces';font-size:1.45rem;color:#241c11;margin-bottom:6px;font-weight:500}
+.ref-card p{color:#6a5f4b;font-size:.94rem;font-weight:300}
+.leist-note{margin-top:40px;text-align:center;color:#6a5f4b;font-style:italic;font-family:'Fraunces'}.leist-note b{color:#241c11;font-style:normal}
+.showband{border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;
+ background:linear-gradient(rgba(20,14,8,.86),rgba(27,20,13,.86)),url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=70");background-size:cover;background-position:center;background-attachment:fixed}
+.showband .inner{max-width:720px;margin:0 auto}
+.showband h2{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:300;margin:16px 0 22px}.showband h2 em{font-style:italic;color:var(--gold-l)}
+.showband p{color:#D8CFBB;font-weight:300;font-size:1.05rem}
+.bmarks{display:flex;justify-content:center;gap:56px;margin-top:40px;flex-wrap:wrap}
+.bmarks div b{display:block;font-family:'Fraunces';font-size:2.3rem;color:var(--gold-l)}.bmarks div span{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.reserve{background:var(--bg2)}
+.res-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.reserve h2{font-size:clamp(2.1rem,4.6vw,3.4rem);font-weight:300;margin-bottom:20px}.reserve p{color:#D3CAB6;font-weight:300;margin-bottom:24px}
+.res-phone{font-family:'Fraunces';font-size:2.1rem;color:var(--gold-l)}
+.res-info{margin-top:26px;border-top:1px solid var(--line);padding-top:22px;font-size:.92rem;color:var(--muted);line-height:2}.res-info b{color:var(--cream);font-weight:500}
+.map iframe{width:100%;min-height:360px;border:0;border-radius:2px;filter:grayscale(.2) contrast(.95)}
+footer{background:#140E08;padding:64px 0 32px;position:relative;z-index:2;border-top:1px solid var(--line)}
+.f-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:42px}.f-top .brand{margin-bottom:16px}
+.f-top p{color:var(--muted);font-weight:300;font-size:.93rem;max-width:300px}
+.f-col h4{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-l);margin-bottom:16px;font-family:'Inter'}
+.f-col a,.f-col span{display:block;color:#BEB49F;font-size:.92rem;margin-bottom:10px;font-weight:300}.f-col a:hover{color:var(--gold-l)}
+.f-bottom{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.75rem;color:var(--muted)}
+.pill{position:fixed;right:24px;bottom:24px;z-index:50;background:var(--gold);color:#1B140D;padding:14px 24px;border-radius:999px;font-weight:600;font-size:.8rem;letter-spacing:.06em;box-shadow:0 14px 34px -12px rgba(0,0,0,.6);opacity:0;transform:translateY(20px);transition:opacity .4s,transform .4s}.pill.show{opacity:1;transform:none}.pill:hover{background:var(--gold-l)}
+@media(max-width:900px){.nav-links{display:none}.nav-links.open{display:flex;position:absolute;top:100%;right:0;left:0;flex-direction:column;background:rgba(20,14,8,.97);padding:20px 32px;gap:20px;border-bottom:1px solid var(--line)}.burger{display:flex}.story-grid,.res-grid,.ref-grid,.f-top{grid-template-columns:1fr;gap:40px}.story-visual{aspect-ratio:16/11}.sig-item{grid-template-columns:36px 1fr;gap:14px}.sig-item .tag{display:none}section{padding:82px 0}.showband{background-attachment:scroll}}
+@media(max-width:560px){.wrap{padding:0 20px}.hero-inner{padding:80px 0 70px}.hmeta{gap:24px}.bmarks{gap:30px}.marquee .mq-track span{font-size:1.2rem}}
+</style>
+</head>
+<body>
+<div class="grain"></div><div class="prog" id="prog"></div>
+<div class="demo">Unverbindliche Design-Vorschau · Variante <b>Premium</b> · gestaltet von Webagentur Petja Klass</div>
+<header id="hdr"><div class="wrap nav">
+<a href="#" class="brand"><span class="rule"></span>Schreinerei Herbert</a>
+<nav class="nav-links" id="navlinks"><a href="#haus">Haus</a><a href="#handwerk">Handwerk</a><a href="#referenzen">Referenzen</a><a href="#kontakt">Kontakt</a><a href="#kontakt" class="rsv">Anfragen</a></nav>
+<button class="burger" onclick="document.getElementById('navlinks').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+<section class="hero"><div class="wrap hero-inner">
+<span class="eyebrow">Nürnberg · Meisterbetrieb · seit 1945</span>
+<h1><span class="l">Schreinerei</span><span class="l">Herbert</span></h1>
+<p class="sub">Innenausbau, Möbel nach Maß und die Restaurierung wertvoller Stücke — in zweiter Generation, mit der Präzision von Meisterhand.</p>
+<div class="actions"><a href="#kontakt" class="cta-gold">Projekt anfragen</a><a href="#referenzen" class="cta-line">Referenzen ansehen →</a></div>
+<div class="hero-meta"><div class="hmeta">
+<div><span>Gegründet</span><b>1945 · 2. Generation</b></div>
+<div><span>Standort</span><b>Eibacher Hauptstr. 91, Nürnberg</b></div>
+<div><span>Schwerpunkt</span><b>Ausbau &amp; Restaurierung</b></div>
+</div></div>
+</div></section>
+<div class="marquee"><div class="mq-track">
+<span>Innenausbau</span><span>Möbelrestaurierung</span><span>Denkmalpflege</span><span>Drechseln</span><span>Vergolden</span><span>Schnitzen</span><span>Ladenbau</span><span>Messebau</span><span>Innenausbau</span><span>Möbelrestaurierung</span><span>Denkmalpflege</span><span>Drechseln</span><span>Vergolden</span><span>Schnitzen</span><span>Ladenbau</span><span>Messebau</span>
+</div></div>
+<section id="haus"><div class="wrap"><div class="story-grid">
+<div data-reveal>
+<span class="section-num">01 — Das Haus</span>
+<h2>Seit 1945 in <em>Meisterhand</em>.</h2>
+<p><span class="dc">1</span>945 von Schreinermeister Wilhelm Herbert gegründet, wird die Werkstatt heute in zweiter Generation von Schreinermeister und Restaurator Matthias Herbert geführt — mit der gleichen Haltung: handwerkliche Vielfalt, Präzision und der Anspruch, dass jedes Stück ein Einzelstück ist.</p>
+<p>Neben der Werkbank stehen hochmoderne CNC-Maschinen. Alt und neu greifen ineinander — von der Möbelrestaurierung im Denkmalschutz bis zur kompletten Innenraumgestaltung.</p>
+</div>
+<div class="story-visual" data-reveal><div class="cap">Handwerk, das Generationen überdauert.</div></div>
+</div></div></section>
+<section class="sig" id="handwerk"><div class="wrap">
+<div class="sig-head" data-reveal><div><span class="section-num">02 — Das Handwerk</span><h2>Techniken, die man selten sieht</h2></div>
+<p style="color:var(--muted);max-width:340px;font-weight:300">Alte Handwerkskunst, bewahrt und weitergegeben – für Arbeiten, die Bestand haben.</p></div>
+<div class="sig-list">
+<div class="sig-item" data-reveal><span class="no">01</span><div><h3>Restaurierung &amp; Denkmalpflege</h3><div class="dsc">Fachgerechte Aufarbeitung wertvoller Möbel und denkmalgeschützter Substanz — mit Respekt vor dem Original.</div></div><span class="tag">Kernkompetenz</span></div>
+<div class="sig-item" data-reveal><span class="no">02</span><div><h3>Drechseln, Vergolden, Schnitzen</h3><div class="dsc">Traditionelle Techniken, die in der Werkstatt Herbert noch praktiziert werden – für Details, die Serienfertigung nicht kann.</div></div><span class="tag">Tradition</span></div>
+<div class="sig-item" data-reveal><span class="no">03</span><div><h3>Innenausbau nach Maß</h3><div class="dsc">Komplette Inneneinrichtungen für Büros, Läden, Banken und Wohnungen – individuell und mit klarem Raumbezug.</div></div><span class="tag">Ausbau</span></div>
+<div class="sig-item" data-reveal><span class="no">04</span><div><h3>Laden- &amp; Messebau</h3><div class="dsc">Hochwertige Interieurs, in denen Funktion und Design eine geschlossene Einheit bilden.</div></div><span class="tag">Objekt</span></div>
+</div>
+</div></section>
+<section class="ref-sec" id="referenzen"><div class="wrap">
+<div style="text-align:center;max-width:640px;margin:0 auto" data-reveal>
+<span class="section-num">03 — Referenzen</span><h2>Orte, die Nürnberg prägen</h2>
+<p style="color:#6a5f4b;font-weight:300">Eine Auswahl an Projekten, an denen die Schreinerei Herbert mitgebaut hat.</p>
+</div>
+<div class="ref-grid">
+<div class="ref-card" data-reveal><div class="k">Denkmalpflege</div><h3>Altes Rathaus Nürnberg</h3><p>Tonnendecke im denkmalgeschützten historischen Saal.</p></div>
+<div class="ref-card" data-reveal><div class="k">Konzernzentrale</div><h3>PUMA-Hauptverwaltung</h3><p>Kompletter Innenausbau mit designorientierten Möbeln.</p></div>
+<div class="ref-card" data-reveal><div class="k">Öffentlich</div><h3>Klinikum Nürnberg</h3><p>Umfangreiche Innenausbau-Arbeiten.</p></div>
+<div class="ref-card" data-reveal><div class="k">Institution</div><h3>Oberpostdirektion &amp; IHK</h3><p>Innenausstattung repräsentativer Räume.</p></div>
+</div>
+<p class="leist-note" data-reveal>Von der einzelnen Möbelrestaurierung bis zur kompletten Innenraumgestaltung – <b>alles aus einer Meisterhand</b>.</p>
+</div></section>
+<section class="showband"><div class="wrap"><div class="inner" data-reveal>
+<span class="section-num">04 — Anspruch</span>
+<h2>Jedes Stück ein <em>Einzelstück</em>.</h2>
+<p>Die Konzeption unserer Möbel hebt sich in Individualität und Raumbezug wohltuend vom Einerlei der Norm ab. Qualität, die man sieht — und über Jahre spürt.</p>
+<div class="bmarks">
+<div><b>1945</b><span>gegründet</span></div>
+<div><b>2.</b><span>Generation</span></div>
+<div><b>100%</b><span>Einzelanfertigung</span></div>
+</div>
+</div></div></section>
+<section class="reserve" id="kontakt"><div class="wrap"><div class="res-grid">
+<div data-reveal>
+<span class="section-num">05 — Kontakt</span><h2>Sprechen wir über Ihr Projekt</h2>
+<p>Matthias Herbert und sein Team beraten Sie gern – ob Restaurierung, Möbel nach Maß oder kompletter Innenausbau.</p>
+<a href="tel:0911646098" class="res-phone">0911 64 60 98</a>
+<div class="res-info">
+<b>Herbert Einrichtungsbau</b> · Inhaber Matthias Herbert<br>
+Eibacher Hauptstraße 91 · 90451 Nürnberg<br>
+<b>E-Mail</b> · info@schreinerei-nuernberg.de
+</div>
+</div>
+<div data-reveal><div class="map"><iframe loading="lazy" src="https://www.google.com/maps?q=Eibacher%20Hauptstra%C3%9Fe%2091%2090451%20N%C3%BCrnberg&output=embed" title="Karte Schreinerei Herbert"></iframe></div></div>
+</div></div></section>
+<footer><div class="wrap">
+<div class="f-top">
+<div><div class="brand" style="justify-content:flex-start"><span class="rule"></span>Schreinerei Herbert</div>
+<p>Einrichtungsbau &amp; Restaurierung in Nürnberg. Meisterbetrieb in zweiter Generation seit 1945.</p></div>
+<div class="f-col"><h4>Haus</h4><a href="#haus">Über uns</a><a href="#handwerk">Handwerk</a><a href="#referenzen">Referenzen</a></div>
+<div class="f-col"><h4>Kontakt</h4><span>Eibacher Hauptstr. 91<br>90451 Nürnberg</span><a href="tel:0911646098">0911 64 60 98</a><a href="mailto:info@schreinerei-nuernberg.de">info@schreinerei-nuernberg.de</a></div>
+</div>
+<div class="f-bottom"><span>© Schreinerei Herbert Nürnberg · Design-Vorschau (Variante Premium)</span><span>Beispiel-Fotos · Konzept &amp; Gestaltung: Webagentur Petja Klass</span></div>
+</div></footer>
+<a href="#kontakt" class="pill" id="pill">Projekt anfragen</a>
+<script>
+var hdr=document.getElementById('hdr'),prog=document.getElementById('prog'),pill=document.getElementById('pill');
+function onScroll(){var y=scrollY,h=document.body.scrollHeight-innerHeight;hdr.classList.toggle('scrolled',y>40);prog.style.width=(h>0?(y/h*100):0)+'%';pill.classList.toggle('show',y>innerHeight*0.9);}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.14});
+document.querySelectorAll('[data-reveal]').forEach(function(el){io.observe(el);});
+</script>
+</body></html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zahnarztpraxis Dr. Achim Schmidt · Bayreuth · CMD & Zahngesundheit</title>
+<meta name="description" content="Zahnarztpraxis Dr. Achim Schmidt in Bayreuth – ganzheitliche Zahnmedizin mit Schwerpunkt CMD, Prophylaxe, Implantologie und ästhetischer Zahnheilkunde. Jetzt Termin anfragen.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EFF6F5;--surface:#fff;--teal:#177C71;--teal-d:#0F5B52;--aqua:#3FA99B;--ink:#1E2E34;--muted:#5C6C70;--line:#DBEAE6}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.eyebrow{font-weight:600;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.demo{background:var(--teal-d);color:#DCEFEA;font-size:.8rem;text-align:center;padding:7px 16px}.demo b{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(239,246,245,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Fraunces';font-size:1.2rem;font-weight:600}
+.brand .mk{width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center}
+.menu{display:flex;gap:24px;align-items:center}.menu a{font-size:.93rem;font-weight:500;color:var(--muted)}.menu a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:#fff;padding:11px 20px;border-radius:999px;font-weight:600;font-size:.9rem;transition:transform .15s,background .2s}
+.btn:hover{background:var(--teal-d);transform:translateY(-1px)}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:0}.burger span{width:24px;height:2px;background:var(--ink)}
+.hero{background:linear-gradient(160deg,#F3F9F8,#DCEEEA)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:70px 24px 78px}
+.hero .badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--teal);padding:7px 14px;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:20px}
+.hero h1{font-size:clamp(2.3rem,5vw,3.8rem);margin-bottom:16px}.hero h1 em{font-style:italic;color:var(--teal)}
+.hero p.lead{font-size:1.1rem;color:var(--muted);max-width:520px;margin-bottom:28px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn.ghost{background:#fff;color:var(--teal);border:1.5px solid var(--teal)}.btn.ghost:hover{background:var(--teal);color:#fff}
+.hero-img{aspect-ratio:5/6;border-radius:20px;overflow:hidden;background:linear-gradient(160deg,#3FA99B,#0F5B52) center/cover;box-shadow:0 30px 60px -30px rgba(15,91,82,.5)}
+.hero-img.ph{background-image:linear-gradient(160deg,rgba(15,91,82,.12),rgba(15,91,82,.28)),url("https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1000&q=72")}
+section{padding:78px 0}
+.shead{text-align:center;max-width:620px;margin:0 auto 46px}.shead h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:12px 0 0}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:30px 26px;text-align:center;transition:transform .2s,box-shadow .2s}
+.feat:hover{transform:translateY(-4px);box-shadow:0 18px 40px -26px rgba(15,91,82,.4)}
+.feat .ic{width:56px;height:56px;border-radius:50%;background:#E3F1EE;color:var(--teal);display:grid;place-items:center;margin:0 auto 14px}
+.feat h3{font-size:1.2rem;margin-bottom:6px}.feat p{color:var(--muted);font-size:.95rem}
+#leistungen{background:#fff}
+.lgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.lchip{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:flex;gap:12px;align-items:center;font-weight:600;color:var(--ink)}
+.lchip .d{width:9px;height:9px;border-radius:50%;background:var(--aqua);flex:none}
+.cmd{background:linear-gradient(160deg,#0F5B52,#177C71);color:#EAF5F2;border-radius:24px;padding:52px 46px;display:grid;grid-template-columns:1.2fr .8fr;gap:38px;align-items:center}
+.cmd h2{color:#fff;font-size:2rem;margin-bottom:14px}.cmd p{color:#D3E9E4;margin-bottom:14px}
+.cmd ul{list-style:none;margin-top:6px}.cmd li{padding:6px 0;color:#EAF5F2;display:flex;gap:10px;align-items:center}
+.cmd li::before{content:"";width:7px;height:7px;border-radius:50%;background:#8FD9CE;flex:none}
+.cmd .box{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:26px;text-align:center}
+.cmd .box b{display:block;font-family:'Fraunces';font-size:1.4rem;color:#fff;margin-bottom:8px}
+.hours-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.htable{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.htable td{padding:13px 18px;font-size:.95rem;border-bottom:1px solid var(--line)}.htable tr:last-child td{border-bottom:0}
+.htable td:first-child{font-weight:600}.htable td:last-child{text-align:right;color:var(--muted)}
+.htable .today{background:#E3F1EE}
+.side-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:34px;text-align:center}
+.side-card h3{font-size:1.4rem;margin-bottom:10px}.side-card p{color:var(--muted);margin-bottom:18px}
+.side-card .ph{font-family:'Fraunces';font-size:1.7rem;color:var(--teal)}
+#kontakt{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--surface)}
+.cinfo{padding:42px}.cinfo h2{font-size:1.9rem;margin-bottom:20px}
+.crow{display:flex;gap:14px;margin-bottom:18px}
+.crow .ic{width:42px;height:42px;border-radius:50%;background:#E3F1EE;color:var(--teal);display:grid;place-items:center;flex:none}
+.crow b{display:block}.crow span{color:var(--muted);font-size:.93rem}
+.map iframe{width:100%;height:100%;min-height:340px;border:0}
+footer{background:#0F2B2A;color:#B9CFCB;padding:42px 0 26px}
+.fgrid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:22px}.fgrid .brand{color:#fff}
+footer a:hover{color:#fff}
+.fnote{border-top:1px solid rgba(255,255,255,.12);padding-top:16px;font-size:.8rem;color:#87a09b;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:860px){.menu{display:none}.burger{display:flex}.hero .wrap{grid-template-columns:1fr}.hero-img{max-width:420px}.feats,.lgrid{grid-template-columns:1fr}.cmd,.hours-wrap,.contact-grid{grid-template-columns:1fr}.cmd{padding:36px 26px}.map iframe{min-height:260px}}
+@media(max-width:480px){.wrap{padding:0 18px}section{padding:58px 0}.cinfo{padding:30px 24px}}
+</style>
+</head>
+<body>
+<div class="demo">Unverbindliche Design-Vorschau · Variante <b>Basis</b> · erstellt von Webagentur Petja Klass</div>
+<header><div class="wrap nav">
+<a href="#" class="brand"><span class="mk">S</span> Dr. Schmidt</a>
+<nav class="menu"><a href="#leistungen">Leistungen</a><a href="#cmd">CMD</a><a href="#termin">Öffnungszeiten</a><a href="#kontakt">Kontakt</a><a href="tel:092123770" class="btn">Termin</a></nav>
+<button class="burger" onclick="var m=document.querySelector('.menu');m.style.display=m.style.display==='flex'?'none':'flex';m.style.flexDirection='column'"><span></span><span></span><span></span></button>
+</div></header>
+<section class="hero"><div class="wrap">
+<div>
+<span class="badge">● Zahnarztpraxis in Bayreuth</span>
+<h1>Für ein gesundes, <em>strahlendes</em> Lächeln.</h1>
+<p class="lead">Willkommen in der Praxis Dr. Achim Schmidt. Moderne, ganzheitliche Zahnmedizin in angenehmer Atmosphäre – mit besonderem Schwerpunkt auf der Behandlung von CMD.</p>
+<div class="cta"><a href="tel:092123770" class="btn">☎ Termin anfragen</a><a href="#leistungen" class="btn ghost">Unsere Leistungen</a></div>
+</div>
+<div class="hero-img ph"></div>
+</div></section>
+<section><div class="wrap"><div class="feats">
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3c-3 0-4 2-4 5 0 4-2 5-2 8a3 3 0 006 0 3 3 0 006 0c0-3-2-4-2-8 0-3-1-5-4-5z"/></svg></div><h3>Ganzheitlich &amp; schonend</h3><p>Wir gehen über die klassische Zahnmedizin hinaus und setzen auf nachhaltige, schonende Methoden.</p></div>
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Moderne Technik</h3><p>Neueste Technologien und kontinuierliche Weiterbildung – immer auf dem aktuellen Stand der Zahnmedizin.</p></div>
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-5-7-11a7 7 0 0114 0c0 6-7 11-7 11z"/><circle cx="12" cy="10" r="2.4"/></svg></div><h3>Der Mensch im Mittelpunkt</h3><p>Wir nehmen uns Zeit, beraten umfassend und stellen Ihre Bedürfnisse in den Mittelpunkt jeder Behandlung.</p></div>
+</div></div></section>
+<section id="leistungen"><div class="wrap">
+<div class="shead"><span class="eyebrow">Unser Leistungsspektrum</span><h2>Für Ihre Zahngesundheit</h2></div>
+<div class="lgrid">
+<div class="lchip"><span class="d"></span>Prophylaxe</div>
+<div class="lchip"><span class="d"></span>Füllungstherapie</div>
+<div class="lchip"><span class="d"></span>Ästhetische Zahnmedizin</div>
+<div class="lchip"><span class="d"></span>Implantologie</div>
+<div class="lchip"><span class="d"></span>Parodontologie</div>
+<div class="lchip"><span class="d"></span>CMD-Behandlung</div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="cmd" id="cmd">
+<div>
+<span class="eyebrow" style="color:#8FD9CE">Unser Schwerpunkt</span>
+<h2>CMD – wenn der Kiefer aus dem Gleichgewicht gerät</h2>
+<p>Eine Funktionsstörung des Kiefergelenks – oft durch nächtliches Zähneknirschen oder Fehlstellungen – kann weit mehr auslösen als Zahnschmerzen:</p>
+<ul><li>Verspannungen, Kopf- und Nackenschmerzen</li><li>Ohrgeräusche</li><li>bis hin zu Haltungsschäden</li></ul>
+</div>
+<div class="box"><b>Fundierte Diagnostik</b><p style="color:#D3E9E4;font-size:.95rem">Individuell angepasste Therapiekonzepte – gezielt auf Ihre Beschwerden, für mehr Lebensqualität im Alltag.</p></div>
+</div></div></section>
+<section id="termin"><div class="wrap">
+<div class="shead"><span class="eyebrow">Wann wir für Sie da sind</span><h2>Öffnungszeiten</h2></div>
+<div class="hours-wrap">
+<table class="htable" id="hoursTable"><tbody>
+<tr data-day="1"><td>Montag</td><td>08:00 – 15:00</td></tr>
+<tr data-day="2"><td>Dienstag</td><td>08:00 – 13:00</td></tr>
+<tr data-day="3"><td>Mittwoch</td><td>08:00 – 13:00 · 15:00 – 19:00</td></tr>
+<tr data-day="4"><td>Donnerstag</td><td>08:00 – 14:00 · 15:00 – 19:00</td></tr>
+<tr data-day="5"><td>Freitag</td><td>08:00 – 13:00</td></tr>
+<tr data-day="6"><td>Samstag &amp; Sonntag</td><td>geschlossen</td></tr>
+</tbody></table>
+<div class="side-card"><h3>Termin vereinbaren</h3><p>Rufen Sie uns an – wir finden gemeinsam einen passenden Termin für Sie.</p><a href="tel:092123770" class="ph">0921 23770</a></div>
+</div>
+</div></section>
+<section id="kontakt"><div class="wrap"><div class="contact-grid">
+<div class="cinfo"><span class="eyebrow">So finden Sie uns</span><h2>Kontakt &amp; Anfahrt</h2>
+<div class="crow"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.2-7-11a7 7 0 0114 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>Zahnarztpraxis Dr. Achim Schmidt</b><span>Tannhäuserstraße 3, 95445 Bayreuth</span></div></div>
+<div class="crow"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h4l2 5-2.5 1.5a11 11 0 005 5L14 12l5 2 1 6a2 2 0 01-2 2A16 16 0 013 6a2 2 0 011-2z"/></svg></div><div><b>Telefon</b><span><a href="tel:092123770">0921 23770</a></span></div></div>
+<div class="crow"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h18v14H3z"/><path d="M3 6l9 7 9-7"/></svg></div><div><b>E-Mail</b><span><a href="mailto:info@schmidt-dr.de">info@schmidt-dr.de</a></span></div></div>
+<a href="tel:092123770" class="btn" style="margin-top:8px">☎ Termin anfragen</a></div>
+<div class="map"><iframe loading="lazy" src="https://www.google.com/maps?q=Tannh%C3%A4userstra%C3%9Fe%203%2095445%20Bayreuth&output=embed" title="Karte Praxis Dr. Schmidt"></iframe></div>
+</div></div></section>
+<footer><div class="wrap">
+<div class="fgrid">
+<div><div class="brand" style="margin-bottom:10px"><span class="mk">S</span> Dr. Achim Schmidt</div><p style="max-width:320px;font-size:.9rem">Zahnarztpraxis in Bayreuth · Ganzheitliche Zahnmedizin mit Schwerpunkt CMD.</p></div>
+<div style="font-size:.92rem;line-height:2"><a href="#leistungen">Leistungen</a><br><a href="#cmd">CMD</a><br><a href="#kontakt">Kontakt</a><br><a href="https://www.schmidt-dr.de/impressum">Impressum</a></div>
+</div>
+<div class="fnote"><span>© Zahnarztpraxis Dr. Achim Schmidt · Design-Vorschau (Variante Basis)</span><span>Beispiel-Fotos zur Veranschaulichung · Konzept: Webagentur Petja Klass</span></div>
+</div></footer>
+<script>
+(function(){var d=new Date().getDay();var map={0:6,6:6};var sel=map[d]!==undefined?map[d]:d;var row=document.querySelector('#hoursTable tr[data-day="'+sel+'"]');if(row)row.classList.add('today');})();
+</script>
+</body></html>
