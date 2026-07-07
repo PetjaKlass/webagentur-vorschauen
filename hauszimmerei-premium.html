@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Die Hauszimmerei — Holzbau & Zimmerei · Obertrubach</title>
+<meta name="description" content="Die Hauszimmerei aus Obertrubach: Zimmerei und Holzbau mit Präzision – Dachstühle, Aufstockungen, Holzrahmenbau und Innenausbau in der Fränkischen Schweiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#15171A;--panel:#1D2024;--timber:#C0873A;--timber-l:#DBA85B;--paper:#ECE7DD;--cream:#E8E3D8;--muted:#8A8F96;--line:rgba(232,227,216,.13)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.mono{font-family:'Space Mono',monospace}
+h1,h2,h3,.disp{font-family:'Anton',sans-serif;font-weight:400;line-height:.95;letter-spacing:.01em;text-transform:uppercase}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1220px;margin:0 auto;padding:0 36px}
+.kick{font-family:'Space Mono',monospace;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--timber-l)}
+.grid-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:80px 80px;opacity:.5;mask-image:radial-gradient(circle at 50% 30%,#000,transparent 80%)}
+.demo{position:relative;z-index:40;background:#0F1113;color:#B8BDC4;font-family:'Space Mono',monospace;font-size:.72rem;text-align:center;padding:8px 16px;letter-spacing:.06em;border-bottom:1px solid var(--line)}.demo b{color:var(--timber-l)}
+.prog{position:fixed;top:0;left:0;height:2px;background:var(--timber);width:0;z-index:60}
+header{position:sticky;top:0;z-index:45;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(15,17,19,.9);backdrop-filter:blur(12px);border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{font-family:'Anton';font-size:1.4rem;letter-spacing:.02em;text-transform:uppercase}.brand span{color:var(--timber-l)}
+.nav-links{display:flex;gap:32px;align-items:center}.nav-links a{font-family:'Space Mono';font-size:.78rem;letter-spacing:.06em;color:var(--cream);opacity:.8}.nav-links a:hover{opacity:1;color:var(--timber-l)}
+.rsv{border:1px solid var(--timber);color:var(--timber-l)!important;padding:9px 18px;opacity:1!important;font-size:.72rem;letter-spacing:.1em;transition:background .3s,color .3s}.rsv:hover{background:var(--timber);color:#15171A!important}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer}.burger span{width:26px;height:2px;background:var(--cream)}
+.hero{position:relative;z-index:2;min-height:92vh;display:flex;align-items:center;
+ background:linear-gradient(100deg,rgba(15,17,19,.92),rgba(21,23,26,.7) 55%,rgba(21,23,26,.35)),
+ url("https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1700&q=72");background-size:cover;background-position:center}
+.hero-inner{padding:100px 0}
+.hero .kick{opacity:0;transform:translateY(16px);animation:rise .8s .2s forwards}
+.hero h1{font-size:clamp(3.4rem,12vw,10rem);margin:18px 0 0;color:#fff}
+.hero h1 .l{display:block;opacity:0;transform:translateY(30px);animation:rise .9s forwards}
+.hero h1 .l:nth-child(1){animation-delay:.3s}.hero h1 .l:nth-child(2){animation-delay:.42s;color:var(--timber-l);margin-left:.06em}
+.hero .sub{max-width:520px;font-weight:300;font-size:1.12rem;color:#D6D9DD;margin:26px 0 36px;opacity:0;transform:translateY(16px);animation:rise .8s .66s forwards}
+.hero .actions{display:flex;gap:20px;align-items:center;flex-wrap:wrap;opacity:0;transform:translateY(16px);animation:rise .8s .8s forwards}
+.cta{background:var(--timber);color:#15171A;padding:15px 30px;font-family:'Space Mono';font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;transition:transform .25s,box-shadow .25s}.cta:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(192,135,58,.55)}
+.cta-line{font-family:'Space Mono';font-size:.8rem;border-bottom:1px solid var(--line);padding-bottom:4px;transition:border-color .3s}.cta-line:hover{border-color:var(--timber)}
+@keyframes rise{to{opacity:1;transform:none}}
+.stats{position:relative;z-index:2;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line)}
+.stat{background:var(--panel);padding:34px 26px}
+.stat .num{font-family:'Anton';font-size:2.6rem;color:var(--timber-l)}
+.stat .lbl{font-family:'Space Mono';font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+[data-reveal]{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}[data-reveal].in{opacity:1;transform:none}
+section{position:relative;z-index:2;padding:120px 0}
+.lead-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:end;margin-bottom:56px}
+.lead-grid h2{font-size:clamp(2.6rem,6vw,5rem);color:#fff}
+.lead-grid h2 span{color:var(--timber-l)}
+.lead-grid p{color:var(--muted);font-weight:300}
+.leist{border-top:1px solid var(--line)}
+.li{display:grid;grid-template-columns:80px 1fr 1.1fr;gap:30px;align-items:center;padding:30px 6px;border-bottom:1px solid var(--line);transition:background .35s,padding .35s}
+.li:hover{background:linear-gradient(90deg,rgba(192,135,58,.08),transparent);padding-left:22px}
+.li .no{font-family:'Space Mono';color:var(--timber-l);font-size:.9rem}
+.li h3{font-family:'Anton';font-size:1.7rem;text-transform:none;letter-spacing:0}
+.li p{color:var(--muted);font-weight:300;font-size:.95rem}
+.band{position:relative;z-index:2;min-height:70vh;display:flex;align-items:flex-end;
+ background:linear-gradient(rgba(15,17,19,.35),rgba(15,17,19,.85)),url("https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1700&q=72");background-size:cover;background-position:center;background-attachment:fixed}
+.band .wrap{padding-bottom:60px}
+.band .kick{color:var(--timber-l)}
+.band h2{font-size:clamp(2.4rem,6vw,5rem);color:#fff;max-width:14ch;margin-top:14px}
+.material{background:var(--panel)}
+.mat-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.mat-grid h2{font-size:clamp(2.2rem,4.6vw,3.6rem);color:#fff}.mat-grid h2 span{color:var(--timber-l)}
+.mat-grid p{color:#C7CBD0;font-weight:300;margin-top:18px}
+.mat-vis{aspect-ratio:1/1;background:linear-gradient(160deg,rgba(192,135,58,.16),rgba(15,17,19,.5)),url("https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1100&q=72");background-size:cover;background-position:center;border:1px solid var(--line)}
+.kontakt{text-align:center}
+.kontakt h2{font-size:clamp(2.4rem,6vw,5rem);color:#fff}
+.kontakt .mail{font-family:'Space Mono';font-size:1.15rem;color:var(--timber-l);margin:22px 0;display:inline-block}
+.kmeta{display:flex;justify-content:center;gap:48px;flex-wrap:wrap;color:var(--muted);font-family:'Space Mono';font-size:.82rem}
+footer{background:#0F1113;border-top:1px solid var(--line);padding:56px 0 30px;position:relative;z-index:2}
+.f-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.f-top p{color:var(--muted);font-weight:300;max-width:320px;margin-top:12px}
+.f-links{font-family:'Space Mono';font-size:.82rem;line-height:2.1}.f-links a:hover{color:var(--timber-l)}
+.fbot{border-top:1px solid var(--line);margin-top:30px;padding-top:18px;font-family:'Space Mono';font-size:.72rem;color:var(--muted)}
+.pill{position:fixed;right:24px;bottom:24px;z-index:50;background:var(--timber);color:#15171A;padding:14px 22px;font-family:'Space Mono';font-size:.74rem;font-weight:700;letter-spacing:.06em;box-shadow:0 14px 30px -12px rgba(0,0,0,.6);opacity:0;transform:translateY(20px);transition:opacity .4s,transform .4s}.pill.show{opacity:1;transform:none}
+@media(max-width:900px){.nav-links{display:none}.nav-links.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:rgba(15,17,19,.97);padding:20px 36px;gap:18px;border-bottom:1px solid var(--line)}.burger{display:flex}
+ .stats .wrap{grid-template-columns:1fr 1fr}.lead-grid,.mat-grid{grid-template-columns:1fr;gap:34px}.li{grid-template-columns:50px 1fr;gap:16px}.li p{display:none}.band{background-attachment:scroll}section{padding:80px 0}}
+</style>
+</head>
+<body>
+<div class="grid-bg"></div>
+<div class="prog" id="prog"></div>
+<div class="demo">UNVERBINDLICHE DESIGN-VORSCHAU · VARIANTE <b>PREMIUM</b> · GESTALTET VON WEBAGENTUR PETJA KLASS</div>
+<header id="hdr"><div class="wrap nav">
+<a href="#" class="brand">DIE HAUS<span>ZIMMEREI</span></a>
+<nav class="nav-links" id="nav"><a href="#leistungen">Leistungen</a><a href="#material">Werkstoff</a><a href="#kontakt">Kontakt</a><a href="#kontakt" class="rsv">Anfrage</a></nav>
+<button class="burger" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+<section class="hero"><div class="wrap hero-inner">
+<span class="kick">Obertrubach · Fränkische Schweiz · Zimmerei &amp; Holzbau</span>
+<h1><span class="l">Wir bauen</span><span class="l">mit Holz.</span></h1>
+<p class="sub">Dachstühle, Aufstockungen, Holzrahmenbau. Vom ersten Strich bis zum letzten Sparren – mit der Präzision, die tragende Konstruktionen verlangen.</p>
+<div class="actions"><a href="#kontakt" class="cta">Projekt anfragen</a><a href="#leistungen" class="cta-line">Leistungen →</a></div>
+</div></section>
+<div class="stats"><div class="wrap">
+<div class="stat"><div class="num">100%</div><div class="lbl">Werkstoff Holz</div></div>
+<div class="stat"><div class="num">Meister</div><div class="lbl">Handwerk &amp; Statik</div></div>
+<div class="stat"><div class="num">Region</div><div class="lbl">Fränkische Schweiz</div></div>
+<div class="stat"><div class="num">Neu+Alt</div><div class="lbl">Bau &amp; Sanierung</div></div>
+</div></div>
+<section id="leistungen"><div class="wrap">
+<div class="lead-grid" data-reveal>
+<h2>Was wir <span>können</span></h2>
+<p>Von der tragenden Konstruktion bis zum sichtbaren Detail – Zimmererhandwerk in seiner ganzen Breite.</p>
+</div>
+<div class="leist">
+<div class="li" data-reveal><div class="no">01</div><h3>Dachstühle</h3><p>Neubau und Rekonstruktion tragender Dachkonstruktionen – millimetergenau abgebunden.</p></div>
+<div class="li" data-reveal><div class="no">02</div><h3>Aufstockungen &amp; Anbauten</h3><p>Neuer Wohnraum in Holzbauweise – schnell, sauber, statisch durchdacht.</p></div>
+<div class="li" data-reveal><div class="no">03</div><h3>Holzrahmenbau</h3><p>Wände und ganze Gebäude aus Holz – wärmeeffizient und nachhaltig.</p></div>
+<div class="li" data-reveal><div class="no">04</div><h3>Carports &amp; Überdachungen</h3><p>Freistehend oder angebaut – Konstruktionen, die Wetter und Zeit trotzen.</p></div>
+<div class="li" data-reveal><div class="no">05</div><h3>Innenausbau in Holz</h3><p>Decken, Böden, Verkleidungen – Holz sichtbar gemacht, dort wo es zählt.</p></div>
+<div class="li" data-reveal><div class="no">06</div><h3>Sanierung &amp; Reparatur</h3><p>Fachgerechte Instandsetzung historischer und bestehender Holzbauten.</p></div>
+</div>
+</div></section>
+<section class="band"><div class="wrap" data-reveal>
+<span class="kick">Anspruch</span>
+<h2>Fertige Dachstühle sagen mehr als jeder Werbetext.</h2>
+</div></section>
+<section class="material" id="material"><div class="wrap"><div class="mat-grid">
+<div data-reveal>
+<span class="kick">Werkstoff Holz</span>
+<h2>Ein Material, das <span>lebt</span>.</h2>
+<p>Holz ist warm, tragfähig und nachwachsend – wenn man es beherrscht. Wir verbinden traditionelles Zimmererhandwerk mit moderner Abbundtechnik, damit jede Konstruktion so präzise sitzt, wie sie soll.</p>
+<p>Aus der Region, für die Region: Bauen mit Holz ist bei uns nicht Trend, sondern Handwerk.</p>
+</div>
+<div class="mat-vis" data-reveal></div>
+</div></div></section>
+<section class="kontakt" id="kontakt"><div class="wrap" data-reveal>
+<span class="kick">Kontakt</span>
+<h2>Bauen wir?</h2>
+<a href="mailto:info@hauszimmerei.de" class="mail">info@hauszimmerei.de</a>
+<div class="kmeta"><span>Obertrubach</span><span>Fränkische Schweiz</span><span>Zimmerei &amp; Holzbau</span></div>
+</div></section>
+<footer><div class="wrap">
+<div class="f-top">
+<div><div class="brand">DIE HAUS<span>ZIMMEREI</span></div><p>Zimmerei &amp; Holzbau aus Obertrubach. Dachstühle, Aufstockungen, Holzrahmenbau in der Fränkischen Schweiz.</p></div>
+<div class="f-links"><a href="#leistungen">Leistungen</a><br><a href="#material">Werkstoff</a><br><a href="#kontakt">Kontakt</a><br><a href="mailto:info@hauszimmerei.de">info@hauszimmerei.de</a></div>
+</div>
+<div class="fbot">© DIE HAUSZIMMEREI · DESIGN-VORSCHAU (PREMIUM) · BEISPIEL-FOTOS · KONZEPT &amp; GESTALTUNG: WEBAGENTUR PETJA KLASS</div>
+</div></footer>
+<a href="#kontakt" class="pill" id="pill">Projekt anfragen</a>
+<script>
+var hdr=document.getElementById('hdr'),prog=document.getElementById('prog'),pill=document.getElementById('pill');
+function os(){var y=scrollY,h=document.body.scrollHeight-innerHeight;hdr.classList.toggle('scrolled',y>40);prog.style.width=(h>0?y/h*100:0)+'%';pill.classList.toggle('show',y>innerHeight*.9);}
+addEventListener('scroll',os,{passive:true});os();
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{threshold:.14});
+document.querySelectorAll('[data-reveal]').forEach(function(el){io.observe(el);});
+</script>
+</body></html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Garten- & Landschaftsbau Friedel — Raum Bayreuth</title>
+<meta name="description" content="Garten- und Landschaftsbau Friedel im Raum Bayreuth: Gartengestaltung, Terrassen, Wege, Wasseranlagen und Gartenpflege – Ihr Garten, von Grund auf gedacht.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#24402C;--green-d:#152619;--terra:#C06A3A;--terra-l:#D9895A;--sand:#EFE7D6;--cream:#F2EEE2;--muted:#A7B0A3;--line:rgba(242,238,226,.15)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--green-d);color:var(--cream);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.06}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 34px}
+.eyebrow{font-family:'Inter';font-weight:500;font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--terra-l)}
+.demo{background:#0F1B12;color:#BFC7BB;font-size:.75rem;text-align:center;padding:8px 16px;letter-spacing:.06em;border-bottom:1px solid var(--line);position:relative;z-index:40}.demo b{color:var(--terra-l)}
+.prog{position:fixed;top:0;left:0;height:2px;background:var(--terra);width:0;z-index:60}
+header{position:sticky;top:0;z-index:45;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(15,27,18,.9);backdrop-filter:blur(12px);border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.brand{font-family:'Playfair Display';font-size:1.4rem;font-weight:600}.brand span{color:var(--terra-l)}
+.nav-links{display:flex;gap:34px;align-items:center}.nav-links a{font-size:.84rem;letter-spacing:.04em;color:var(--cream);opacity:.82}.nav-links a:hover{opacity:1}
+.rsv{border:1px solid var(--terra);color:var(--terra-l)!important;padding:9px 22px;border-radius:999px;opacity:1!important;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;transition:background .3s,color .3s}.rsv:hover{background:var(--terra);color:#152619!important}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer}.burger span{width:26px;height:1.5px;background:var(--cream)}
+.hero{position:relative;min-height:94vh;display:flex;align-items:flex-end;overflow:hidden;
+ background:linear-gradient(180deg,rgba(15,27,18,.5),rgba(15,27,18,.35) 40%,rgba(15,27,18,.9)),
+ url("https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1700&q=72");background-size:cover;background-position:center}
+.hero-inner{position:relative;z-index:3;padding-bottom:80px;width:100%}
+.hero .eyebrow{opacity:0;transform:translateY(16px);animation:rise .9s .2s forwards}
+.hero h1{font-size:clamp(3rem,9vw,7rem);font-weight:500;margin:18px 0 0;max-width:14ch}
+.hero h1 em{font-style:italic;color:var(--terra-l)}
+.hero h1 .l{display:block;opacity:0;transform:translateY(28px);animation:rise 1s forwards}
+.hero h1 .l:nth-child(1){animation-delay:.3s}.hero h1 .l:nth-child(2){animation-delay:.44s}
+.hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-top:30px}
+.hero .sub{max-width:440px;font-weight:300;font-size:1.1rem;color:#E4E7DF;opacity:0;transform:translateY(16px);animation:rise .9s .68s forwards}
+.actions{display:flex;gap:18px;align-items:center;opacity:0;transform:translateY(16px);animation:rise .9s .82s forwards}
+.cta{background:var(--terra);color:#fff;padding:15px 30px;border-radius:999px;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:transform .25s,box-shadow .25s}.cta:hover{transform:translateY(-2px);box-shadow:0 16px 30px -14px rgba(192,106,58,.6)}
+.cta-line{font-size:.82rem;border-bottom:1px solid var(--line);padding-bottom:4px;transition:border-color .3s}.cta-line:hover{border-color:var(--terra)}
+@keyframes rise{to{opacity:1;transform:none}}
+[data-reveal]{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}[data-reveal].in{opacity:1;transform:none}
+section{padding:120px 0}
+.intro{background:var(--green);text-align:center}
+.intro p{font-family:'Playfair Display';font-style:italic;font-size:clamp(1.5rem,3.4vw,2.5rem);max-width:900px;margin:16px auto 0;line-height:1.4;color:#EDEADD}
+.leist{background:var(--green-d)}
+.lhead{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:end;margin-bottom:52px}
+.lhead h2{font-size:clamp(2.4rem,5vw,3.8rem)}.lhead h2 em{font-style:italic;color:var(--terra-l)}
+.lhead p{color:var(--muted);font-weight:300}
+.lgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.lcard{background:var(--green);border:1px solid var(--line);border-radius:18px;padding:30px 28px;transition:transform .25s,border-color .25s}
+.lcard:hover{transform:translateY(-5px);border-color:var(--terra)}
+.lcard .ic{width:46px;height:46px;border-radius:50%;background:rgba(192,106,58,.16);color:var(--terra-l);display:grid;place-items:center;margin-bottom:14px}
+.lcard h3{font-size:1.4rem;margin-bottom:6px}.lcard p{color:var(--muted);font-weight:300;font-size:.94rem}
+/* seasons */
+.seasons{background:var(--green)}
+.shead{text-align:center;max-width:640px;margin:0 auto 50px}.shead h2{font-size:clamp(2.4rem,5vw,3.8rem)}
+.srow{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.scard{border:1px solid var(--line);border-radius:16px;padding:28px 24px;position:relative;overflow:hidden;min-height:220px;display:flex;flex-direction:column;justify-content:flex-end;background:var(--green-d)}
+.scard .s{font-family:'Playfair Display';font-style:italic;color:var(--terra-l);font-size:1.05rem;margin-bottom:6px}
+.scard h3{font-size:1.5rem;margin-bottom:8px}.scard p{color:var(--muted);font-weight:300;font-size:.9rem}
+.scard::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--terra);opacity:.7}
+/* band */
+.band{min-height:70vh;display:flex;align-items:flex-end;background:linear-gradient(rgba(15,27,18,.25),rgba(15,27,18,.85)),url("https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1700&q=72");background-size:cover;background-position:center;background-attachment:fixed}
+.band .wrap{padding-bottom:60px}.band h2{color:#fff;font-size:clamp(2.2rem,5.4vw,4.4rem);max-width:15ch}
+/* story */
+.story{background:var(--green-d)}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.story h2{font-size:clamp(2.2rem,4.6vw,3.6rem)}.story h2 em{font-style:italic;color:var(--terra-l)}
+.story p{color:#D6DCD1;font-weight:300;margin-top:16px}
+.story-vis{aspect-ratio:4/5;border-radius:20px;background:linear-gradient(160deg,rgba(36,64,44,.2),rgba(15,27,18,.5)),url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1100&q=72");background-size:cover;background-position:center}
+.kontakt{background:var(--green);text-align:center}
+.kontakt h2{font-size:clamp(2.4rem,5.4vw,4.2rem)}
+.kontakt .mail{font-family:'Playfair Display';font-size:1.5rem;color:var(--terra-l);margin:20px 0;display:inline-block}
+.kmeta{display:flex;justify-content:center;gap:46px;flex-wrap:wrap;color:var(--muted);font-weight:300}
+footer{background:#0F1B12;border-top:1px solid var(--line);padding:56px 0 30px;text-align:center}
+.fbot{color:var(--muted);font-size:.76rem;border-top:1px solid var(--line);padding-top:20px;margin-top:22px}
+.pill{position:fixed;right:24px;bottom:24px;z-index:50;background:var(--terra);color:#fff;padding:14px 24px;border-radius:999px;font-size:.76rem;font-weight:600;letter-spacing:.06em;box-shadow:0 14px 30px -12px rgba(0,0,0,.6);opacity:0;transform:translateY(20px);transition:opacity .4s,transform .4s}.pill.show{opacity:1;transform:none}
+@media(max-width:900px){.nav-links{display:none}.nav-links.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:rgba(15,27,18,.97);padding:20px 34px;gap:18px;border-bottom:1px solid var(--line)}.burger{display:flex}
+ .lhead,.story-grid{grid-template-columns:1fr;gap:34px}.lgrid,.srow{grid-template-columns:1fr 1fr}.band{background-attachment:scroll}section{padding:80px 0}}
+@media(max-width:560px){.lgrid,.srow{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<div class="demo">Unverbindliche Design-Vorschau · Variante <b>Premium</b> · gestaltet von Webagentur Petja Klass</div>
+<header id="hdr"><div class="wrap nav">
+<a href="#" class="brand">Friedel <span>Garten</span></a>
+<nav class="nav-links" id="nav"><a href="#leistungen">Leistungen</a><a href="#jahreszeiten">Der Garten</a><a href="#kontakt" class="rsv">Anfrage</a></nav>
+<button class="burger" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+<section class="hero"><div class="wrap hero-inner">
+<span class="eyebrow">Garten- &amp; Landschaftsbau · Raum Bayreuth</span>
+<h1><span class="l">Wir gestalten</span><span class="l"><em>Gärten</em>, die bleiben.</span></h1>
+<div class="row">
+<p class="sub">Von der ersten Idee bis zur letzten Pflanze: Gartenplanung, Terrassen, Wege und Wasser – handgemacht, für draußen gedacht.</p>
+<div class="actions"><a href="#kontakt" class="cta">Garten anfragen</a><a href="#leistungen" class="cta-line">Leistungen →</a></div>
+</div>
+</div></section>
+<section class="intro"><div class="wrap" data-reveal>
+<span class="eyebrow">Friedel Garten- &amp; Landschaftsbau</span>
+<p>„Ein guter Garten wird nicht angelegt – er wird gedacht, gepflanzt und darf wachsen."</p>
+</div></section>
+<section class="leist" id="leistungen"><div class="wrap">
+<div class="lhead" data-reveal>
+<h2>Alles für Ihren <em>Garten</em></h2>
+<p>Ob Neuanlage oder Umgestaltung – wir übernehmen die Arbeit, die einen Garten erst zum Wohnraum unter freiem Himmel macht.</p>
+</div>
+<div class="lgrid">
+<div class="lcard" data-reveal><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2C8 6 8 10 12 14c4-4 4-8 0-12zM12 14v8M8 18l4 2 4-2"/></svg></div><h3>Gartengestaltung</h3><p>Planung und Neuanlage – vom Konzept bis zur fertigen Bepflanzung.</p></div>
+<div class="lcard" data-reveal><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg></div><h3>Terrassen &amp; Wege</h3><p>Pflaster-, Naturstein- und Wegebau – tragfähig und schön.</p></div>
+<div class="lcard" data-reveal><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 12c3-4 6-4 9 0s6 4 9 0M3 17c3-4 6-4 9 0s6 4 9 0"/></svg></div><h3>Teich &amp; Wasser</h3><p>Teiche, Bachläufe und Wasseranlagen – Ruhepunkte im Garten.</p></div>
+<div class="lcard" data-reveal><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 21V7M4 7l6-3M10 4v17M10 8l6-3M16 5v16M16 9l4-2v14"/></svg></div><h3>Zäune &amp; Sichtschutz</h3><p>Natürliche Grenzen und Sichtschutz – aus Holz, Stein oder Grün.</p></div>
+<div class="lcard" data-reveal><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22V8M12 8c0-3 2-5 5-5 0 3-2 5-5 5zM12 12c0-3-2-5-5-5 0 3 2 5 5 5z"/></svg></div><h3>Bepflanzung</h3><p>Stauden, Gehölze, Rasen – abgestimmt auf Standort und Jahreszeit.</p></div>
+<div class="lcard" data-reveal><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20l7-7M11 13c-2-2-2-5 0-7 2 2 2 5 0 7zM14 10l6-6M20 4l0 5-5 0"/></svg></div><h3>Gartenpflege</h3><p>Damit Ihr Garten schön bleibt – regelmäßig und zuverlässig.</p></div>
+</div>
+</div></section>
+<section class="seasons" id="jahreszeiten"><div class="wrap">
+<div class="shead" data-reveal><span class="eyebrow">Ein Garten durchs Jahr</span><h2>Vier Jahreszeiten, ein Garten</h2></div>
+<div class="srow">
+<div class="scard" data-reveal><div class="s">Frühling</div><h3>Anlegen</h3><p>Pflanzzeit: Beete, Rasen und Gehölze setzen den Grundstein.</p></div>
+<div class="scard" data-reveal><div class="s">Sommer</div><h3>Genießen</h3><p>Terrasse, Wasser und Schatten – der Garten als Wohnzimmer.</p></div>
+<div class="scard" data-reveal><div class="s">Herbst</div><h3>Umgestalten</h3><p>Die beste Zeit für Wege, Pflaster und größere Projekte.</p></div>
+<div class="scard" data-reveal><div class="s">Winter</div><h3>Planen</h3><p>Wir entwerfen, damit im Frühjahr sofort losgelegt werden kann.</p></div>
+</div>
+</div></section>
+<section class="band"><div class="wrap" data-reveal><span class="eyebrow" style="color:#fff;opacity:.8">Handwerk fürs Freie</span><h2>Gartenbau lebt von Bildern – und die entstehen bei uns draußen.</h2></div></section>
+<section class="story"><div class="wrap"><div class="story-grid">
+<div data-reveal>
+<span class="eyebrow">Warum Friedel</span>
+<h2>Draußen <em>zuhause</em>.</h2>
+<p>Ein Garten ist mehr als eine Fläche – er ist Rückzugsort, Treffpunkt und ein Stück Natur direkt vor der Tür. Wir denken ihn als Ganzes: Boden, Wege, Wasser, Pflanzen und die Ruhe dazwischen.</p>
+<p>Aus einer Hand, aus der Region – und mit dem Blick dafür, wie ein Garten in fünf Jahren aussieht, nicht nur am Tag der Übergabe.</p>
+</div>
+<div class="story-vis" data-reveal></div>
+</div></div></section>
+<section class="kontakt" id="kontakt"><div class="wrap" data-reveal>
+<span class="eyebrow">Kontakt</span>
+<h2>Reden wir über Ihren Garten.</h2>
+<a href="mailto:gala-bau-friedel@web.de" class="mail">gala-bau-friedel@web.de</a>
+<div class="kmeta"><span>Raum Bayreuth</span><span>Garten- &amp; Landschaftsbau</span><span>Neuanlage &amp; Pflege</span></div>
+</div></section>
+<footer><div class="wrap">
+<div class="brand" style="font-size:1.4rem">Friedel <span style="color:var(--terra-l)">Garten</span></div>
+<p style="color:var(--muted);font-weight:300;max-width:440px;margin:12px auto 0">Garten- &amp; Landschaftsbau im Raum Bayreuth · Gestaltung, Terrassen, Wasser &amp; Pflege.</p>
+<div class="fbot">© Garten- &amp; Landschaftsbau Friedel · Design-Vorschau (Premium) · Beispiel-Fotos &amp; -Texte · Konzept &amp; Gestaltung: Webagentur Petja Klass</div>
+</div></footer>
+<a href="#kontakt" class="pill" id="pill">Garten anfragen</a>
+<script>
+var hdr=document.getElementById('hdr'),prog=document.getElementById('prog'),pill=document.getElementById('pill');
+function os(){var y=scrollY,h=document.body.scrollHeight-innerHeight;hdr.classList.toggle('scrolled',y>40);prog.style.width=(h>0?y/h*100:0)+'%';pill.classList.toggle('show',y>innerHeight*.9);}
+addEventListener('scroll',os,{passive:true});os();
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{threshold:.14});
+document.querySelectorAll('[data-reveal]').forEach(function(el){io.observe(el);});
+</script>
+</body></html>
